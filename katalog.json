@@ -32,23 +32,30 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 75,
-    "versionName": "0.3.75",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.75/apex-0.3.75.apk",
+    "versionCode": 81,
+    "versionName": "0.3.81",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.81/apex-0.3.81.apk",
     "bytes": 45628044,
-    "sha256": "1ad8e7855a28b12497b1ba7c586c5a5685453f60851530bdcd9d4408981154bd",
+    "sha256": "34fb3a41612735e55f0e1e8a05e11cba801ffaa2b0d2597e321c27c1e5b72891",
     "zmiany": [
-      "Naprawiona pętla komunikatu głosowego „za 100 metrów skręć”",
-      "Adres Stacji działa też po http w sieci domowej, z zaufaniem do jej certyfikatu",
-      "Osobne okno Wiadomości, powiadomienia z własnego telefonu z wyborem aplikacji",
-      "Pogoda wzdłuż trasy bezpośrednio z Open-Meteo",
-      "Ustawienia ze Stacji pobierane automatycznie po wpisaniu jej adresu",
-      "Pasek dolny: dotknięcie przełącza cel i następny punkt",
-      "Krętość w planowaniu pętli i opisy pól w Połączeniach",
-      "Pływający przycisk Uwaga, potwierdzenie wysłania uwagi"
+      "Liczenie trasy online przez dodatek w domu, z zapasem offline",
+      "Drzewa w lasach i parkach (Funkcje: Drzewa na mapie)",
+      "Ikony stacji w pasku dolnym rosną przy zbliżaniu",
+      "Dotknięcie znaku limitu pokazuje źródło limitu i pozycję, z przyciskiem zgłoszenia błędu",
+      "Rozszerzony audyt wyglądu o powiadomienia"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.81",
+      "zmiany": [
+        "Liczenie trasy online przez dodatek w domu, z zapasem offline",
+        "Drzewa w lasach i parkach (Funkcje: Drzewa na mapie)",
+        "Ikony stacji w pasku dolnym rosną przy zbliżaniu",
+        "Dotknięcie znaku limitu pokazuje źródło limitu i pozycję, z przyciskiem zgłoszenia błędu",
+        "Rozszerzony audyt wyglądu o powiadomienia"
+      ]
+    },
     {
       "versionName": "0.3.75",
       "zmiany": [
