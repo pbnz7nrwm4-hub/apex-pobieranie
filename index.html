@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex – nawigacja motocyklowa</title>
+<meta name="description" content="Apex: nawigacja motocyklowa offline na Androida. Pobierz aplikację i mapy.">
+<link rel="icon" href="apex-ikona.svg">
+<style>
+:root{--bg:#0e1116;--card:#171b22;--line:#262c36;--tx:#f2f4f7;--mut:#9aa4b2;--acc:#0a84ff;--ok:#2fb350;--road:#1c2129}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:28px 16px 48px}
+header{display:flex;align-items:center;gap:14px}
+header img{width:56px;height:56px;border-radius:14px}
+header b{font-size:28px;letter-spacing:.5px}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.1;margin:36px 0 10px}
+.lead{color:var(--mut);font-size:19px;max-width:620px;margin:0 0 26px}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;font-size:21px;padding:18px 30px;border-radius:18px;box-shadow:0 8px 28px rgba(10,132,255,.35)}
+.btn:active{transform:translateY(1px)}
+.ver{color:var(--mut);font-size:15px;margin:12px 2px 0}
+.bikes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:44px 0 10px}
+.bike{background:linear-gradient(#141920,#10141a);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.bike svg{display:block;width:100%;height:auto}
+.bike figcaption{padding:10px 16px 14px;font-weight:700}
+.bike figcaption small{display:block;color:var(--mut);font-weight:500}
+figure{margin:0}
+h2{font-size:24px;margin:44px 0 14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s;padding:0;margin:0;list-style:none}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--acc);font-weight:800;margin-bottom:10px}
+.steps b{display:block;margin-bottom:4px}
+.steps span{color:var(--mut);font-size:16px}
+.maps{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.map{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;display:flex;justify-content:space-between;gap:10px}
+.map small{color:var(--mut)}
+.note{color:var(--mut);font-size:15px}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:18px;color:var(--mut);font-size:14px}
+footer a{color:var(--mut)}
+/* animacja */
+.spin{animation:spin 1.1s linear infinite;transform-box:fill-box;transform-origin:center}
+.bob{animation:bob 1.6s ease-in-out infinite}
+.dash{animation:dash .7s linear infinite}
+.b2 .spin{animation-duration:.95s}.b3 .spin{animation-duration:.8s}
+.b2 .bob{animation-delay:-.5s}.b3 .bob{animation-delay:-1s}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.6px)}}
+@keyframes dash{to{stroke-dashoffset:-60}}
+@media (prefers-reduced-motion:reduce){.spin,.bob,.dash{animation:none}}
+@media (max-width:760px){.bikes,.steps{grid-template-columns:1fr}.btn{width:100%;justify-content:center}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="kolo">
+      <circle r="29" fill="none" stroke="#0a0c10" stroke-width="10"/>
+      <circle r="23" fill="none" stroke="#c9d1db" stroke-width="2.4"/>
+      <g class="spin" stroke="#aeb7c2" stroke-width="2.2" stroke-linecap="round">
+        <path d="M0-22V22M-22 0H22M-15.6-15.6 15.6 15.6M-15.6 15.6 15.6-15.6"/>
+      </g>
+      <circle r="10" fill="#3a424e" stroke="#8792a0" stroke-width="1.6"/>
+      <circle r="3.4" fill="#c9d1db"/>
+    </g>
+    <linearGradient id="niebo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8a"/><stop offset="1" stop-color="#8fa3ba"/></linearGradient>
+    <g id="droga">
+      <rect width="320" height="190" fill="url(#niebo)"/>
+      <path d="M0 150 40 118 80 140 130 104 190 142 240 112 320 148V166H0z" fill="#4c5f78" opacity=".55"/>
+      <rect x="0" y="162" width="320" height="28" fill="#2a303a"/>
+      <path class="dash" d="M-60 178H380" stroke="#e9edf2" stroke-width="3" stroke-dasharray="30 30" opacity=".7"/>
+    </g>
+  </defs>
+</svg>
+<main>
+  <header><img src="apex-ikona.svg" alt=""><b>Apex</b></header>
+
+  <h1>Nawigacja motocyklowa, która działa bez internetu</h1>
+  <p class="lead">Trasy szybkie i kręte, pętle na wolne popołudnie, stacje i postoje po drodze, wspólna jazda ekipą. Mapy pobierasz raz i jedziesz.</p>
+  <a class="btn" id="pobierz" href="apex.apk">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
+    Pobierz Apex
+  </a>
+  <p class="ver" id="wersja">Android 8 lub nowszy · telefon albo tablet</p>
+
+  <div class="bikes">
+    <figure class="bike b1">
+      <svg viewBox="0 0 320 190" role="img" aria-label="Animowany motocykl turystyczno-terenowy">
+        <use href="#droga"/>
+        <g class="bob">
+          <path d="M72 133 142 118" stroke="#59626e" stroke-width="7" stroke-linecap="round"/>
+          <path d="M112 112 58 94l-4 11 54 20z" fill="#b9c1cb"/>
+          <path d="M252 130 214 60" stroke="#c9d1db" stroke-width="5" stroke-linecap="round"/>
+          <path d="M66 88 128 104M100 92 126 124" stroke="#2c333d" stroke-width="5" stroke-linecap="round"/><path d="M124 98h62l6 40h-64z" fill="#2c333d"/>
+          <path d="M140 104h34v26h-34z" fill="#454e5a"/>
+          <path d="M128 138h60l-6 9h-48z" fill="#8792a0"/>
+          <path d="M46 75 94 78" stroke="#8792a0" stroke-width="4" stroke-linecap="round"/>
+          <path d="M58 80 98 82l3 11-32-2z" fill="#e9edf2"/>
+          <path d="M94 84q30-10 58-2l6 14-58-2z" fill="#15181d"/>
+          <path d="M150 80q22-24 58-14l7 18-54 14z" fill="#e9edf2"/>
+          <path d="M162 88 208 74l3 8-44 12z" fill="#1f5fd0"/>
+          <path d="M168 95 211 83l1 4-41 11z" fill="#e23b3b"/>
+          <path d="M210 72 270 86l-5 5-52-7z" fill="#e9edf2"/>
+          <path d="M212 62 221 28l6 2-5 38z" fill="#9fd0ff" opacity=".55"/>
+          <path d="M221 62h9l3 11h-10z" fill="#ffe9a8"/>
+          <path d="M213 60 197 51" stroke="#15181d" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <use href="#kolo" x="72" y="133" transform="translate(72 133) scale(.98) translate(-72 -133)"/>
+        <use href="#kolo" x="252" y="130" transform="translate(252 130) scale(1.08) translate(-252 -130)"/>
+      </svg>
+      <figcaption>BMW F 850 GS <small>rocznik 2022</small></figcaption>
+    </figure>
+
+    <figure class="bike b2">
+      <svg viewBox="0 0 320 190" role="img" aria-label="Animowany motocykl turystyczny">
+        <use href="#droga"/>
+        <g class="bob">
+          <path d="M74 132 140 122" stroke="#59626e" stroke-width="7" stroke-linecap="round"/>
+          <path d="M122 135H52l-2 10h72z" fill="#b9c1cb"/>
+          <path d="M250 132 226 72" stroke="#c9d1db" stroke-width="5" stroke-linecap="round"/>
+          <path d="M70 90 128 106" stroke="#2c333d" stroke-width="6" stroke-linecap="round"/><path d="M112 96h52v44h-52z" fill="#2c333d"/>
+          <path d="M150 78q35-28 76-12l14 26q-4 27-35 42l-55 4-10-38z" fill="#3d5a80"/>
+          <path d="M168 96q26-16 52-8l6 10q-6 16-24 26l-30 2z" fill="#2c4466"/>
+          <path d="M214 64 226 22q6-1 6 6l-2 44z" fill="#9fd0ff" opacity=".55"/>
+          <path d="M229 70h10l4 12h-12z" fill="#ffe9a8"/>
+          <path d="M222 113q28-25 58-1l-6 5q-24-17-46 0z" fill="#3d5a80"/>
+          <path d="M88 84q32-12 64-4l-2 16H92z" fill="#15181d"/>
+          <path d="M52 74 92 80v14l-28-4z" fill="#3d5a80"/>
+          <rect x="50" y="92" width="60" height="36" rx="9" fill="#2c4466" stroke="#547aa8" stroke-width="2"/>
+          <path d="M60 104h40" stroke="#547aa8" stroke-width="2"/>
+          <path d="M215 62 202 52" stroke="#15181d" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <use href="#kolo" x="74" y="132"/>
+        <use href="#kolo" x="250" y="132"/>
+      </svg>
+      <figcaption>Honda NT1100 <small>rocznik 2025</small></figcaption>
+    </figure>
+
+    <figure class="bike b3">
+      <svg viewBox="0 0 320 190" role="img" aria-label="Animowany motocykl typu naked">
+        <use href="#droga"/>
+        <g class="bob">
+          <path d="M78 132 142 120" stroke="#59626e" stroke-width="7" stroke-linecap="round"/>
+          <path d="M246 132 214 66" stroke="#c9d1db" stroke-width="5" stroke-linecap="round"/>
+          <path d="M88 86 130 104M108 92 128 124" stroke="#2c333d" stroke-width="5" stroke-linecap="round"/><path d="M126 98h62l4 42h-62z" fill="#2c333d"/>
+          <path d="M140 106h36v26h-36z" fill="#454e5a"/>
+          <path d="M118 140h44l-2 10h-44z" fill="#b9c1cb"/>
+          <path d="M150 84 126 122M150 84l44 30" stroke="#1f5fd0" stroke-width="4" stroke-linecap="round"/>
+          <path d="M148 82q24-26 56-12l6 20-52 12z" fill="#1f5fd0"/>
+          <path d="M200 74l24 10-18 20-18-6z" fill="#174aa3"/>
+          <rect x="216" y="68" width="9" height="22" rx="3.5" fill="#ffe9a8"/>
+          <path d="M104 86q24-8 46-2l6 14-46-2z" fill="#15181d"/>
+          <path d="M74 70 108 84l2 10-24-6z" fill="#1f5fd0"/>
+          <path d="M96 92 62 112" stroke="#15181d" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M228 112q20-14 40 2l-5 4q-15-10-30 0z" fill="#1f5fd0"/>
+          <path d="M213 62 198 54" stroke="#15181d" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <use href="#kolo" x="78" y="132"/>
+        <use href="#kolo" x="246" y="132"/>
+      </svg>
+      <figcaption>Suzuki GSX-8S <small>rocznik 2024</small></figcaption>
+    </figure>
+  </div>
+  <p class="note">Na tych motocyklach jeździmy. Apex działa na każdym.</p>
+
+  <h2>Jak zacząć</h2>
+  <ol class="steps">
+    <li><b>Pobierz i zainstaluj</b><span>Dotknij „Pobierz Apex” na telefonie lub tablecie z Androidem. Przy pierwszej instalacji zgódź się na instalowanie z przeglądarki.</span></li>
+    <li><b>Wybierz mapę</b><span>Apex zapyta o województwo i sam pobierze mapę. Najlepiej przez Wi‑Fi.</span></li>
+    <li><b>Jedź</b><span>Wpisz cel albo wybierz pętlę. Internet nie jest już potrzebny.</span></li>
+  </ol>
+
+  <h2>Mapy</h2>
+  <div class="maps" id="mapy"><div class="map"><span>Lista map pojawi się w aplikacji</span></div></div>
+  <p class="note">Mapy pobiera się w aplikacji: Ustawienia → Mapy.</p>
+
+  <footer>
+    <span id="zrodla">Dane map © autorzy <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).</span><br>
+    Nazwy motocykli należą do ich producentów; strona nie jest z nimi związana. Projekt prywatny, bez gwarancji.
+  </footer>
+</main>
+<script>
+(async function () {
+  var mb = function (b) { return b >= 1e9 ? (b / 1e9).toFixed(1).replace(".", ",") + " GB" : Math.round(b / 1e6) + " MB"; };
+  try {
+    var r = await fetch("katalog.json", { cache: "no-store" });
+    if (!r.ok) return;
+    var k = await r.json();
+    if (k.aplikacja && k.aplikacja.url) {
+      document.getElementById("pobierz").href = k.aplikacja.url;
+      document.getElementById("wersja").textContent = "Wersja " + k.aplikacja.versionName + " · " + mb(k.aplikacja.bytes) + " · Android 8 lub nowszy";
+    }
+    if (Array.isArray(k.mapy) && k.mapy.length) {
+      var box = document.getElementById("mapy");
+      box.textContent = "";
+      k.mapy.forEach(function (m) {
+        var d = document.createElement("div"), a = document.createElement("span"), s = document.createElement("small");
+        d.className = "map"; a.textContent = m.nazwa; s.textContent = mb(m.bytes) + " · " + m.data;
+        d.append(a, s); box.append(d);
+      });
+    }
+    if (k.zrodla) document.getElementById("zrodla").textContent = k.zrodla;
+  } catch (e) { /* strona działa także bez katalogu */ }
+})();
+</script>
+</body>
+</html>
