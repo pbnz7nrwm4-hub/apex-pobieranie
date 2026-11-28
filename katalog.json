@@ -1,5 +1,31 @@
 {
   "wersja": 1,
   "mapy": [],
-  "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA)."
+  "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
+  "aplikacja": {
+    "versionCode": 29,
+    "versionName": "0.3.29",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.29/apex-0.3.29.apk",
+    "bytes": 45423191,
+    "sha256": "388ce417f2319622e2c8d11c70c8122cbbe7339172f4aec456782f56943c8918",
+    "zmiany": [
+      "Pełny ekran i większe przyciski do obsługi w rękawicach",
+      "Nowy podgląd trasy z porównaniem wariantów",
+      "Drogi: Dozwolone, Unikaj albo Zakaz, osobno dla motocykla i samochodu",
+      "Głos po polsku, połączenia i wiadomości z iPhone'a",
+      "Pobieranie map i aktualizacji prosto w aplikacji"
+    ]
+  },
+  "historia": [
+    {
+      "versionName": "0.3.29",
+      "zmiany": [
+        "Pełny ekran i większe przyciski do obsługi w rękawicach",
+        "Nowy podgląd trasy z porównaniem wariantów",
+        "Drogi: Dozwolone, Unikaj albo Zakaz, osobno dla motocykla i samochodu",
+        "Głos po polsku, połączenia i wiadomości z iPhone'a",
+        "Pobieranie map i aktualizacji prosto w aplikacji"
+      ]
+    }
+  ]
 }
