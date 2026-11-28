@@ -32,20 +32,24 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 81,
-    "versionName": "0.3.81",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.81/apex-0.3.81.apk",
-    "bytes": 45628044,
-    "sha256": "34fb3a41612735e55f0e1e8a05e11cba801ffaa2b0d2597e321c27c1e5b72891",
+    "versionCode": 84,
+    "versionName": "0.3.84",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.84/apex-0.3.84.apk",
+    "bytes": 45628040,
+    "sha256": "2e33a1700801f5eee7543033b01f713228c4ede617db0d4a834c69c0d678643d",
     "zmiany": [
-      "Liczenie trasy online przez dodatek w domu, z zapasem offline",
-      "Drzewa w lasach i parkach (Funkcje: Drzewa na mapie)",
-      "Ikony stacji w pasku dolnym rosną przy zbliżaniu",
-      "Dotknięcie znaku limitu pokazuje źródło limitu i pozycję, z przyciskiem zgłoszenia błędu",
-      "Rozszerzony audyt wyglądu o powiadomienia"
+      "Naprawione sprawdzanie aktualizacji, gdy ustawiony jest adres Stacji",
+      "Pole opisu pól w Połączeniach i krótsze menu na telefonie bez zmian"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.84",
+      "zmiany": [
+        "Naprawione sprawdzanie aktualizacji, gdy ustawiony jest adres Stacji",
+        "Pole opisu pól w Połączeniach i krótsze menu na telefonie bez zmian"
+      ]
+    },
     {
       "versionName": "0.3.81",
       "zmiany": [
