@@ -35,6 +35,9 @@ h2{font-size:24px;margin:44px 0 14px}
 .map{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;display:flex;justify-content:space-between;gap:10px}
 .map small{color:var(--mut)}
 .note{color:var(--mut);font-size:15px}
+.wer{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 18px;margin-bottom:10px}
+.wer b{display:block;margin-bottom:4px}
+.wer ul{margin:0;padding-left:20px;color:var(--mut)}
 footer{margin-top:48px;border-top:1px solid var(--line);padding-top:18px;color:var(--mut);font-size:14px}
 footer a{color:var(--mut)}
 /* animacja */
@@ -169,6 +172,11 @@ footer a{color:var(--mut)}
     <li><b>Jedź</b><span>Wpisz cel albo wybierz pętlę. Internet nie jest już potrzebny.</span></li>
   </ol>
 
+  <div id="nowosci" hidden>
+    <h2>Co nowego</h2>
+    <div id="historia"></div>
+  </div>
+
   <h2>Mapy</h2>
   <div class="maps" id="mapy"><div class="map"><span>Lista map pojawi się w aplikacji</span></div></div>
   <p class="note">Mapy pobiera się w aplikacji: Ustawienia → Mapy.</p>
@@ -197,6 +205,17 @@ footer a{color:var(--mut)}
         d.className = "map"; a.textContent = m.nazwa; s.textContent = mb(m.bytes) + " · " + m.data;
         d.append(a, s); box.append(d);
       });
+    }
+    var hist = Array.isArray(k.historia) ? k.historia.filter(function (h) { return Array.isArray(h.zmiany) && h.zmiany.length; }).slice(0, 5) : [];
+    if (hist.length) {
+      var hb = document.getElementById("historia");
+      hist.forEach(function (h) {
+        var d = document.createElement("div"), b = document.createElement("b"), u = document.createElement("ul");
+        d.className = "wer"; b.textContent = "Wersja " + h.versionName;
+        h.zmiany.forEach(function (z) { var li = document.createElement("li"); li.textContent = z; u.append(li); });
+        d.append(b, u); hb.append(d);
+      });
+      document.getElementById("nowosci").hidden = false;
     }
     if (k.zrodla) document.getElementById("zrodla").textContent = k.zrodla;
   } catch (e) { /* strona działa także bez katalogu */ }
