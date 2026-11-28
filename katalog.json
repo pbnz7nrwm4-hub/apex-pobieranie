@@ -8,6 +8,26 @@
       "bytes": 309593660,
       "sha256": "9c972c03fe491fc6a3543ff69f06fc4c4934521549809f66733ef4b4045fd89b",
       "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-slask-2026-11-28-2/apex-slask-2026-11-28.zip"
+    },
+    {
+      "id": "polska",
+      "nazwa": "Polska",
+      "data": "2026-11-28",
+      "bytes": 3928133278,
+      "sha256": "8b41114a7cb10ba9b0aa925e98c6e4c3f6a7b28da791dd8b57dd440a91434b10",
+      "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-28/apex-polska-2026-11-28.zip",
+      "czesci": [
+        {
+          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-28/apex-polska-2026-11-28.zip.001",
+          "bytes": 1992294400,
+          "sha256": "3b0ddbe8f5a0856d383e43db8ee7fe5868e9778c94f3973101227201459d9ee5"
+        },
+        {
+          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-28/apex-polska-2026-11-28.zip.002",
+          "bytes": 1935838878,
+          "sha256": "35ed8f8461279b04d1668933c6d565ca2999c21a31073712e04138cf78b34601"
+        }
+      ]
     }
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
