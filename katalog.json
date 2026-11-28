@@ -32,22 +32,36 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 60,
-    "versionName": "0.3.60",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.60/apex-0.3.60.apk",
-    "bytes": 45492891,
-    "sha256": "cd00fdf93e368e98131914d686736e91dd591400b122e8c06f05f4d493d3215c",
+    "versionCode": 75,
+    "versionName": "0.3.75",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.75/apex-0.3.75.apk",
+    "bytes": 45628044,
+    "sha256": "1ad8e7855a28b12497b1ba7c586c5a5685453f60851530bdcd9d4408981154bd",
     "zmiany": [
-      "Odcinkowy pomiar prędkości: średnia, limit i długość do końca, ostrzeżenie głosowe",
-      "Przyciski + i − do przybliżania mapy, nazwa ulicy na karcie manewru przesuwa się zamiast być ucięta",
-      "Wiadomości z iPhone'a: treść w komunikacie z przyciskiem Czytaj, lista na górze ekranu Telefon, także inne aplikacje",
-      "Jasność ręczna działa na Navitelu, motyw Noc i tryb Słońce spójne w menu",
-      "Pętla liczy się równolegle, krótsze czekanie",
-      "Opisy przy ustawieniach, przycisk Audyt wyglądu",
-      "Zgłoś uwagę, Co nowego, Inna trasa w jeździe, wspólna trasa w Ekipie, adresy najbliższej ulicy, promy i tunele"
+      "Naprawiona pętla komunikatu głosowego „za 100 metrów skręć”",
+      "Adres Stacji działa też po http w sieci domowej, z zaufaniem do jej certyfikatu",
+      "Osobne okno Wiadomości, powiadomienia z własnego telefonu z wyborem aplikacji",
+      "Pogoda wzdłuż trasy bezpośrednio z Open-Meteo",
+      "Ustawienia ze Stacji pobierane automatycznie po wpisaniu jej adresu",
+      "Pasek dolny: dotknięcie przełącza cel i następny punkt",
+      "Krętość w planowaniu pętli i opisy pól w Połączeniach",
+      "Pływający przycisk Uwaga, potwierdzenie wysłania uwagi"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.75",
+      "zmiany": [
+        "Naprawiona pętla komunikatu głosowego „za 100 metrów skręć”",
+        "Adres Stacji działa też po http w sieci domowej, z zaufaniem do jej certyfikatu",
+        "Osobne okno Wiadomości, powiadomienia z własnego telefonu z wyborem aplikacji",
+        "Pogoda wzdłuż trasy bezpośrednio z Open-Meteo",
+        "Ustawienia ze Stacji pobierane automatycznie po wpisaniu jej adresu",
+        "Pasek dolny: dotknięcie przełącza cel i następny punkt",
+        "Krętość w planowaniu pętli i opisy pól w Połączeniach",
+        "Pływający przycisk Uwaga, potwierdzenie wysłania uwagi"
+      ]
+    },
     {
       "versionName": "0.3.60",
       "zmiany": [
