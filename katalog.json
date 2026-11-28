@@ -12,20 +12,34 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 29,
-    "versionName": "0.3.29",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.29/apex-0.3.29.apk",
-    "bytes": 45423191,
-    "sha256": "388ce417f2319622e2c8d11c70c8122cbbe7339172f4aec456782f56943c8918",
+    "versionCode": 60,
+    "versionName": "0.3.60",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.60/apex-0.3.60.apk",
+    "bytes": 45492891,
+    "sha256": "cd00fdf93e368e98131914d686736e91dd591400b122e8c06f05f4d493d3215c",
     "zmiany": [
-      "Pełny ekran i większe przyciski do obsługi w rękawicach",
-      "Nowy podgląd trasy z porównaniem wariantów",
-      "Drogi: Dozwolone, Unikaj albo Zakaz, osobno dla motocykla i samochodu",
-      "Głos po polsku, połączenia i wiadomości z iPhone'a",
-      "Pobieranie map i aktualizacji prosto w aplikacji"
+      "Odcinkowy pomiar prędkości: średnia, limit i długość do końca, ostrzeżenie głosowe",
+      "Przyciski + i − do przybliżania mapy, nazwa ulicy na karcie manewru przesuwa się zamiast być ucięta",
+      "Wiadomości z iPhone'a: treść w komunikacie z przyciskiem Czytaj, lista na górze ekranu Telefon, także inne aplikacje",
+      "Jasność ręczna działa na Navitelu, motyw Noc i tryb Słońce spójne w menu",
+      "Pętla liczy się równolegle, krótsze czekanie",
+      "Opisy przy ustawieniach, przycisk Audyt wyglądu",
+      "Zgłoś uwagę, Co nowego, Inna trasa w jeździe, wspólna trasa w Ekipie, adresy najbliższej ulicy, promy i tunele"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.60",
+      "zmiany": [
+        "Odcinkowy pomiar prędkości: średnia, limit i długość do końca, ostrzeżenie głosowe",
+        "Przyciski + i − do przybliżania mapy, nazwa ulicy na karcie manewru przesuwa się zamiast być ucięta",
+        "Wiadomości z iPhone'a: treść w komunikacie z przyciskiem Czytaj, lista na górze ekranu Telefon, także inne aplikacje",
+        "Jasność ręczna działa na Navitelu, motyw Noc i tryb Słońce spójne w menu",
+        "Pętla liczy się równolegle, krótsze czekanie",
+        "Opisy przy ustawieniach, przycisk Audyt wyglądu",
+        "Zgłoś uwagę, Co nowego, Inna trasa w jeździe, wspólna trasa w Ekipie, adresy najbliższej ulicy, promy i tunele"
+      ]
+    },
     {
       "versionName": "0.3.29",
       "zmiany": [
