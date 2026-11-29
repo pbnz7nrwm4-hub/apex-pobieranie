@@ -32,16 +32,32 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 157,
-    "versionName": "0.3.157",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.157/apex-0.3.157.apk",
-    "bytes": 46197441,
-    "sha256": "f444ff4c0f4a16bd1a75296533a45da087228d0e896049bda3682e0728743228",
+    "versionCode": 161,
+    "versionName": "0.3.161",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.161/apex-0.3.161.apk",
+    "bytes": 46213821,
+    "sha256": "98ab1eca66e7ef53ae3c7bc1c9877af6b5dfc726e96c6bf9f91438c1208cd37e",
     "zmiany": [
-      "Czytelny pasek stanu w prawym górnym rogu (GPS, motocykl, telefon, bateria) na jasnej mapie"
+      "Poprawki z audytu wyglądu: ciemna klawiatura w nocy, ikony w Funkcjach i Miejscach, pełne opisy",
+      "Mapy: bez zbędnego „Spróbuj ponownie”, mniejszy przycisk Usuń",
+      "O programie: numer wersji aplikacji",
+      "Przyciski zoomu nad paskiem „Dokąd jedziemy?”",
+      "Połączenia: Zapisz tylko po „Wpisz ręcznie”",
+      "Audyt wysyła wszystkie arkusze, bez zasłaniających kart"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.161",
+      "zmiany": [
+        "Poprawki z audytu wyglądu: ciemna klawiatura w nocy, ikony w Funkcjach i Miejscach, pełne opisy",
+        "Mapy: bez zbędnego „Spróbuj ponownie”, mniejszy przycisk Usuń",
+        "O programie: numer wersji aplikacji",
+        "Przyciski zoomu nad paskiem „Dokąd jedziemy?”",
+        "Połączenia: Zapisz tylko po „Wpisz ręcznie”",
+        "Audyt wysyła wszystkie arkusze, bez zasłaniających kart"
+      ]
+    },
     {
       "versionName": "0.3.157",
       "zmiany": [
