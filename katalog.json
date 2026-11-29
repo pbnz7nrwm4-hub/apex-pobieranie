@@ -32,23 +32,36 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 109,
-    "versionName": "0.3.109",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.109/apex-0.3.109.apk",
-    "bytes": 46160872,
-    "sha256": "b39ca0f602bbf05be42d9e941fe367c0ab43c6cd1e6bd78da465c33413500df2",
+    "versionCode": 123,
+    "versionName": "0.3.123",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.123/apex-0.3.123.apk",
+    "bytes": 46179435,
+    "sha256": "bf8f1cd422c8730f5f1b42d2b6ab25c68d396487910473a3b97fd695c7aea501",
     "zmiany": [
-      "Pasek posuwu trasy: przycisk Przebieg trasy, suwak do celu z podglądem na mapie, km, czasem i ETA oraz listą Po drodze",
-      "Zmień trasę: warianty pojawiają się kolejno, wszystkie widać na mapie w kolorach kart z dymkami różnicy czasu, Szybko zawsze na liście, przełącznik Mapa i Lista",
-      "Omiń drogi płatne i Omiń autostrady jednym dotknięciem",
-      "Ekran Dokąd: widoczne pole Skąd oraz punkty po drodze (dodaj, usuń)",
-      "Liczenie online: w źródle trasy widać powód, gdy dodatek zawiódł, a warianty liczą się online z zapasem offline",
-      "Pogoda na trasie jako karty z ikonami, kilometrem, godziną, deszczem i wiatrem",
-      "Chowanie przycisków w jeździe po 5 lub 10 s (Ekran, dźwięk, zasilanie)",
-      "Dziennik: pomiar płynności i ostatnie zdarzenia dołączane do Zgłoś uwagę"
+      "Pasek trasy z miejscami po drodze stale na mapie (pion), opcja Ukryty/Widoczny",
+      "Mały pasek stanu z osobnymi ikonami GPS, Skrzynka, Telefon",
+      "Pogoda na trasie: kafel, przycisk w jeździe, miejscowości",
+      "Zmień trasę: warianty liczone równolegle, czytelniejszy ekran",
+      "Online: konkretny powód błędu",
+      "Miejsca w jeździe: pytanie Stacja, Jedzenie, Parking nie znika",
+      "Pętla w trybie Samochód: okno z pytaniem",
+      "Pytanie o wysłanie dziennika po awarii"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.123",
+      "zmiany": [
+        "Pasek trasy z miejscami po drodze stale na mapie (pion), opcja Ukryty/Widoczny",
+        "Mały pasek stanu z osobnymi ikonami GPS, Skrzynka, Telefon",
+        "Pogoda na trasie: kafel, przycisk w jeździe, miejscowości",
+        "Zmień trasę: warianty liczone równolegle, czytelniejszy ekran",
+        "Online: konkretny powód błędu",
+        "Miejsca w jeździe: pytanie Stacja, Jedzenie, Parking nie znika",
+        "Pętla w trybie Samochód: okno z pytaniem",
+        "Pytanie o wysłanie dziennika po awarii"
+      ]
+    },
     {
       "versionName": "0.3.109",
       "zmiany": [
