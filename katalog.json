@@ -32,22 +32,36 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 90,
-    "versionName": "0.3.90",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.90/apex-0.3.90.apk",
-    "bytes": 46128112,
-    "sha256": "d16f676b1b34390e5cdf8fbca503e64191210557f155009eec9a264ee8d0b035",
+    "versionCode": 109,
+    "versionName": "0.3.109",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.109/apex-0.3.109.apk",
+    "bytes": 46160872,
+    "sha256": "b39ca0f602bbf05be42d9e941fe367c0ab43c6cd1e6bd78da465c33413500df2",
     "zmiany": [
-      "Parowanie jednym kodem QR ze Stacji (adres, klucz i dodatek bez wpisywania)",
-      "Kopia ulubionych i tras oraz ceny paliw ze Stacji",
-      "Spotkanie w środku drogi dla ekipy i zmiana zbiórki",
-      "Przejechane drogi: nowe kilometry w pętlach, import GPX",
-      "Ekran Zmień trasę: warianty na górze",
-      "Pola wpisywania wyraźniejsze, skrót Uwaga nie zasłania przycisków",
-      "Mapy: pokazuje mapę w użyciu i powód, gdy nie da się jej włączyć"
+      "Pasek posuwu trasy: przycisk Przebieg trasy, suwak do celu z podglądem na mapie, km, czasem i ETA oraz listą Po drodze",
+      "Zmień trasę: warianty pojawiają się kolejno, wszystkie widać na mapie w kolorach kart z dymkami różnicy czasu, Szybko zawsze na liście, przełącznik Mapa i Lista",
+      "Omiń drogi płatne i Omiń autostrady jednym dotknięciem",
+      "Ekran Dokąd: widoczne pole Skąd oraz punkty po drodze (dodaj, usuń)",
+      "Liczenie online: w źródle trasy widać powód, gdy dodatek zawiódł, a warianty liczą się online z zapasem offline",
+      "Pogoda na trasie jako karty z ikonami, kilometrem, godziną, deszczem i wiatrem",
+      "Chowanie przycisków w jeździe po 5 lub 10 s (Ekran, dźwięk, zasilanie)",
+      "Dziennik: pomiar płynności i ostatnie zdarzenia dołączane do Zgłoś uwagę"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.109",
+      "zmiany": [
+        "Pasek posuwu trasy: przycisk Przebieg trasy, suwak do celu z podglądem na mapie, km, czasem i ETA oraz listą Po drodze",
+        "Zmień trasę: warianty pojawiają się kolejno, wszystkie widać na mapie w kolorach kart z dymkami różnicy czasu, Szybko zawsze na liście, przełącznik Mapa i Lista",
+        "Omiń drogi płatne i Omiń autostrady jednym dotknięciem",
+        "Ekran Dokąd: widoczne pole Skąd oraz punkty po drodze (dodaj, usuń)",
+        "Liczenie online: w źródle trasy widać powód, gdy dodatek zawiódł, a warianty liczą się online z zapasem offline",
+        "Pogoda na trasie jako karty z ikonami, kilometrem, godziną, deszczem i wiatrem",
+        "Chowanie przycisków w jeździe po 5 lub 10 s (Ekran, dźwięk, zasilanie)",
+        "Dziennik: pomiar płynności i ostatnie zdarzenia dołączane do Zgłoś uwagę"
+      ]
+    },
     {
       "versionName": "0.3.90",
       "zmiany": [
