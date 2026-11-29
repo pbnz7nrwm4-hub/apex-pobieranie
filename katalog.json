@@ -62,23 +62,24 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 172,
-    "versionName": "0.3.172",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.172/apex-0.3.172.apk",
+    "versionCode": 175,
+    "versionName": "0.3.175",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.175/apex-0.3.175.apk",
     "bytes": 46230209,
-    "sha256": "0525128ac167bd3d4be002c99bdf175584d280da0a453144471fd8cfa4a11bb3",
+    "sha256": "4767a5e0cb0b0290c6612d7d225d23bd04eb5f83bc1988a7389b5fbf19eb30aa",
     "zmiany": [
-      "Radar opadów (przycisk Radar na mapie, animacja 2 h, RainViewer, online)",
-      "Pogoda na trasie jak na Tab5: pasek ostrzeżenia, kafle, pasek trasy z opadami",
-      "Ciekawe: kafelek w Miejscach, zdjęcia, w bok X km, Pokaż na mapie",
-      "Znak ograniczenia pulsuje kolorem w swoim kwadracie",
-      "Zmień trasę: strzałka pozycji znika, czytelna etykieta czasu",
-      "Komunikaty błędów z dodatku z przyczyną; test połączenia pokazuje silnik tras i Stację",
-      "Gdy trasa wraca offline, karta z przyczyną na 20 s",
-      "Czekanie na silnik tras 25 s"
+      "Stan: lista Usług (internet, dodatek w domu i poza, silnik tras, Stacja, TomTom, pogoda, radar) z kolorami i przyciskiem Sprawdź",
+      "Test połączenia sprawdza też TomTom i Stację"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.175",
+      "zmiany": [
+        "Stan: lista Usług (internet, dodatek w domu i poza, silnik tras, Stacja, TomTom, pogoda, radar) z kolorami i przyciskiem Sprawdź",
+        "Test połączenia sprawdza też TomTom i Stację"
+      ]
+    },
     {
       "versionName": "0.3.172",
       "zmiany": [
