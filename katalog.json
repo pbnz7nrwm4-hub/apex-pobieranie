@@ -32,17 +32,34 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 84,
-    "versionName": "0.3.84",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.84/apex-0.3.84.apk",
-    "bytes": 45628040,
-    "sha256": "2e33a1700801f5eee7543033b01f713228c4ede617db0d4a834c69c0d678643d",
+    "versionCode": 90,
+    "versionName": "0.3.90",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.90/apex-0.3.90.apk",
+    "bytes": 46128112,
+    "sha256": "d16f676b1b34390e5cdf8fbca503e64191210557f155009eec9a264ee8d0b035",
     "zmiany": [
-      "Naprawione sprawdzanie aktualizacji, gdy ustawiony jest adres Stacji",
-      "Pole opisu pól w Połączeniach i krótsze menu na telefonie bez zmian"
+      "Parowanie jednym kodem QR ze Stacji (adres, klucz i dodatek bez wpisywania)",
+      "Kopia ulubionych i tras oraz ceny paliw ze Stacji",
+      "Spotkanie w środku drogi dla ekipy i zmiana zbiórki",
+      "Przejechane drogi: nowe kilometry w pętlach, import GPX",
+      "Ekran Zmień trasę: warianty na górze",
+      "Pola wpisywania wyraźniejsze, skrót Uwaga nie zasłania przycisków",
+      "Mapy: pokazuje mapę w użyciu i powód, gdy nie da się jej włączyć"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.90",
+      "zmiany": [
+        "Parowanie jednym kodem QR ze Stacji (adres, klucz i dodatek bez wpisywania)",
+        "Kopia ulubionych i tras oraz ceny paliw ze Stacji",
+        "Spotkanie w środku drogi dla ekipy i zmiana zbiórki",
+        "Przejechane drogi: nowe kilometry w pętlach, import GPX",
+        "Ekran Zmień trasę: warianty na górze",
+        "Pola wpisywania wyraźniejsze, skrót Uwaga nie zasłania przycisków",
+        "Mapy: pokazuje mapę w użyciu i powód, gdy nie da się jej włączyć"
+      ]
+    },
     {
       "versionName": "0.3.84",
       "zmiany": [
