@@ -84,23 +84,26 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 238,
-    "versionName": "0.3.238",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.238/apex-0.3.238.apk",
-    "bytes": 46469393,
-    "sha256": "1f0eaa05085eabf8a7af4d2a658ef7d8a893c8c4a4dfae0a72f09d2729570cc5",
+    "versionCode": 242,
+    "versionName": "0.3.242",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.242/apex-0.3.242.apk",
+    "bytes": 46469485,
+    "sha256": "d9f91c33a05c44770987a43c1bcc7eafb51058209cf63d866788d0d7a7d7cfc5",
     "zmiany": [
-      "Nowy ekran jazdy: na mapie tylko Głos, Postój i Menu, każdy z podpisem",
-      "Menu z nagłówkami: Zatrzymaj się, Trasa, Ekran i reszta, takie samo w jeździe i na postoju",
-      "Spójne, kolorowe ikony w całej aplikacji",
-      "Trasy najpierw liczy serwer, dopiero potem telefon: Inna trasa, objazdy, pętle, warianty i do 8 punktów po drodze",
-      "Kod dostępu dla kolegi: jeden kod daje trasy online i pobieranie map",
-      "Karta Warunki drogowe: korki i zamknięcia przed tobą na trasie",
-      "Wskazówki nie stają przy liczeniu innej trasy ani przy słabym zasięgu",
-      "Zanik zasilania w jeździe nie wyłącza nawigacji"
+      "Nowa ikona motocykla zamiast roweru.",
+      "Znikła czerwona pinezka w rogu ekranu jazdy (pokazuje się dopiero, gdy przesuwasz podgląd trasy).",
+      "Kod dostępu dla kolegi: jasny komunikat, gdy kod daje same trasy online, a mapy pobiera się zwykłym sposobem."
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.242",
+      "zmiany": [
+        "Nowa ikona motocykla zamiast roweru.",
+        "Znikła czerwona pinezka w rogu ekranu jazdy (pokazuje się dopiero, gdy przesuwasz podgląd trasy).",
+        "Kod dostępu dla kolegi: jasny komunikat, gdy kod daje same trasy online, a mapy pobiera się zwykłym sposobem."
+      ]
+    },
     {
       "versionName": "0.3.238",
       "zmiany": [
@@ -311,16 +314,6 @@
         "Pętla liczy się równolegle, krótsze czekanie",
         "Opisy przy ustawieniach, przycisk Audyt wyglądu",
         "Zgłoś uwagę, Co nowego, Inna trasa w jeździe, wspólna trasa w Ekipie, adresy najbliższej ulicy, promy i tunele"
-      ]
-    },
-    {
-      "versionName": "0.3.29",
-      "zmiany": [
-        "Pełny ekran i większe przyciski do obsługi w rękawicach",
-        "Nowy podgląd trasy z porównaniem wariantów",
-        "Drogi: Dozwolone, Unikaj albo Zakaz, osobno dla motocykla i samochodu",
-        "Głos po polsku, połączenia i wiadomości z iPhone'a",
-        "Pobieranie map i aktualizacji prosto w aplikacji"
       ]
     }
   ],
