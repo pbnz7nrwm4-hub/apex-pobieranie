@@ -62,23 +62,36 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 203,
-    "versionName": "0.3.203",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.203/apex-0.3.203.apk",
-    "bytes": 46436015,
-    "sha256": "b915d7a5391737522f75f324cc9ab4b9cc69b5883e5579ee5280f25fa5678f8e",
+    "versionCode": 238,
+    "versionName": "0.3.238",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.238/apex-0.3.238.apk",
+    "bytes": 46469393,
+    "sha256": "1f0eaa05085eabf8a7af4d2a658ef7d8a893c8c4a4dfae0a72f09d2729570cc5",
     "zmiany": [
-      "Kropka pozycji nie przesuwa się razem z mapą, gdy ją przeglądasz",
-      "Radar ma ciemne tło przy oddaleniu i sam się wyłącza, gdy ruszysz w trasę",
-      "Ustawienia uporządkowane w osiem działów, na górze wyszukiwarka i szybkie przełączniki",
-      "Punkty trasy: wszystkie rodzaje miejsc, także Ciekawe, oraz wyszukiwanie",
-      "Pasek z miejscami po lewej: wybierasz, co pokazywać (stacje, jedzenie znanych sieci, parkingi, fotoradary), a bliskie punkty łączą się w jedną ikonę z liczbą",
-      "Cel bez numeru domu: możesz wybrać skrzyżowanie wybranej ulicy z inną",
-      "Nowe menu w jeździe: duże Stacja, Parking i Jedzenie, a Zakończ trasę osobno, z potwierdzeniem",
-      "Nowy wygląd pogody z ikonami, mrozem i wiatrem"
+      "Nowy ekran jazdy: na mapie tylko Głos, Postój i Menu, każdy z podpisem",
+      "Menu z nagłówkami: Zatrzymaj się, Trasa, Ekran i reszta, takie samo w jeździe i na postoju",
+      "Spójne, kolorowe ikony w całej aplikacji",
+      "Trasy najpierw liczy serwer, dopiero potem telefon: Inna trasa, objazdy, pętle, warianty i do 8 punktów po drodze",
+      "Kod dostępu dla kolegi: jeden kod daje trasy online i pobieranie map",
+      "Karta Warunki drogowe: korki i zamknięcia przed tobą na trasie",
+      "Wskazówki nie stają przy liczeniu innej trasy ani przy słabym zasięgu",
+      "Zanik zasilania w jeździe nie wyłącza nawigacji"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.238",
+      "zmiany": [
+        "Nowy ekran jazdy: na mapie tylko Głos, Postój i Menu, każdy z podpisem",
+        "Menu z nagłówkami: Zatrzymaj się, Trasa, Ekran i reszta, takie samo w jeździe i na postoju",
+        "Spójne, kolorowe ikony w całej aplikacji",
+        "Trasy najpierw liczy serwer, dopiero potem telefon: Inna trasa, objazdy, pętle, warianty i do 8 punktów po drodze",
+        "Kod dostępu dla kolegi: jeden kod daje trasy online i pobieranie map",
+        "Karta Warunki drogowe: korki i zamknięcia przed tobą na trasie",
+        "Wskazówki nie stają przy liczeniu innej trasy ani przy słabym zasięgu",
+        "Zanik zasilania w jeździe nie wyłącza nawigacji"
+      ]
+    },
     {
       "versionName": "0.3.203",
       "zmiany": [
