@@ -32,21 +32,26 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 140,
-    "versionName": "0.3.140",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.140/apex-0.3.140.apk",
-    "bytes": 46179431,
-    "sha256": "4f110ce63ccd25a65056d7292bb83d65fc6b7ffe52aa2dbb093cb2990ef76f57",
+    "versionCode": 143,
+    "versionName": "0.3.143",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.143/apex-0.3.143.apk",
+    "bytes": 46180033,
+    "sha256": "5c581f3770d8966bd061e39942ceed1ae8928f038d610c50e48b224b0e735143",
     "zmiany": [
-      "Ostrzeżenie o fotoradarze i zdarzeniach jako kompaktowa karta (ikona, odległość, Zamknij)",
-      "Mapa w jeździe bliżej w mieście, czytelniejsza",
-      "Limit i prędkość w prawym górnym rogu, większe (poziomo)",
-      "Ostrzeżenia migają płynnie",
-      "Przy mecie nazwa celu zamiast ulicy pod kołami",
-      "Numery dróg w kolorach wg rodzaju (po przebudowie map)"
+      "Karta pogody z ikonami i opcją Pogoda w jeździe",
+      "Grubsza trasa z obwódką, mapa mniej spłaszczona przed zakrętem",
+      "Strzałka przyciągana do trasy"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.143",
+      "zmiany": [
+        "Karta pogody z ikonami i opcją Pogoda w jeździe",
+        "Grubsza trasa z obwódką, mapa mniej spłaszczona przed zakrętem",
+        "Strzałka przyciągana do trasy"
+      ]
+    },
     {
       "versionName": "0.3.140",
       "zmiany": [
