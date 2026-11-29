@@ -12,22 +12,52 @@
     {
       "id": "polska",
       "nazwa": "Polska",
-      "data": "2026-11-28",
-      "bytes": 3928133278,
-      "sha256": "8b41114a7cb10ba9b0aa925e98c6e4c3f6a7b28da791dd8b57dd440a91434b10",
-      "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-28/apex-polska-2026-11-28.zip",
+      "data": "2026-11-29",
+      "bytes": 3848230400,
+      "sha256": "4e8294c6509ca50a689dcf2d93e2c45b100e3046caee6fb9e088f9c2000200dc",
+      "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-29/apex-polska-2026-11-29.zip",
       "czesci": [
         {
-          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-28/apex-polska-2026-11-28.zip.001",
+          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-29/apex-polska-2026-11-29.zip.001",
           "bytes": 1992294400,
-          "sha256": "3b0ddbe8f5a0856d383e43db8ee7fe5868e9778c94f3973101227201459d9ee5"
+          "sha256": "cfff987ab83603fbe487aec0dfaf5f2594c5ea15b2189c80b43045e908c7e7f0"
         },
         {
-          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-28/apex-polska-2026-11-28.zip.002",
-          "bytes": 1935838878,
-          "sha256": "35ed8f8461279b04d1668933c6d565ca2999c21a31073712e04138cf78b34601"
+          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-29/apex-polska-2026-11-29.zip.002",
+          "bytes": 1855936000,
+          "sha256": "4ab0bedacfaeb3d99bd0841e52a1973822000449a359190f2dda6c9d5cf280b9"
         }
-      ]
+      ],
+      "profil": {
+        "wersja": 1,
+        "budynki": "uproszczone",
+        "budynki_min_m2": 40,
+        "budynki_od_zoomu": 15,
+        "poi": [
+          "jedzenie",
+          "noclegi",
+          "widoki",
+          "ladowarki",
+          "moto",
+          "parkingi",
+          "swiatla"
+        ],
+        "paliwo_marka": true,
+        "parkingi_platne": true,
+        "znaki_v2": false,
+        "ciekawe": [
+          "zamki",
+          "muzea",
+          "widoki",
+          "przyroda",
+          "zabytki",
+          "przelecze"
+        ],
+        "poi_limit": {
+          "mb": 24,
+          "wpisow": 300000
+        }
+      }
     }
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
