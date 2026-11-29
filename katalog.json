@@ -13,19 +13,19 @@
       "id": "polska",
       "nazwa": "Polska",
       "data": "2026-11-29",
-      "bytes": 3848230400,
-      "sha256": "4e8294c6509ca50a689dcf2d93e2c45b100e3046caee6fb9e088f9c2000200dc",
-      "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-29/apex-polska-2026-11-29.zip",
+      "bytes": 3342830485,
+      "sha256": "aece4e32680eb82582b76646743e50e32ae80fa87c8bef0ee3f6f51d7371594d",
+      "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-29-2/apex-polska-2026-11-29.zip",
       "czesci": [
         {
-          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-29/apex-polska-2026-11-29.zip.001",
+          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-29-2/apex-polska-2026-11-29.zip.001",
           "bytes": 1992294400,
-          "sha256": "cfff987ab83603fbe487aec0dfaf5f2594c5ea15b2189c80b43045e908c7e7f0"
+          "sha256": "c3781a03ebdf9580d975ac37f9f6b706d2bb22f2cc7bbe0702a55d6d129bb653"
         },
         {
-          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-29/apex-polska-2026-11-29.zip.002",
-          "bytes": 1855936000,
-          "sha256": "4ab0bedacfaeb3d99bd0841e52a1973822000449a359190f2dda6c9d5cf280b9"
+          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-29-2/apex-polska-2026-11-29.zip.002",
+          "bytes": 1350536085,
+          "sha256": "ca13c3c6671e83d2237492ba4e742b2d6fb6ad1748b66f38bf4782e454539fa6"
         }
       ],
       "profil": {
@@ -44,7 +44,7 @@
         ],
         "paliwo_marka": true,
         "parkingi_platne": true,
-        "znaki_v2": false,
+        "znaki_v2": true,
         "ciekawe": [
           "zamki",
           "muzea",
@@ -56,7 +56,29 @@
         "poi_limit": {
           "mb": 24,
           "wpisow": 300000
-        }
+        },
+        "dodatki": [
+          "drzewa",
+          "szpalery",
+          "szczyty",
+          "zrodla",
+          "znaki_stop",
+          "przejazdy_kolejowe",
+          "szlabany",
+          "tunele",
+          "brody",
+          "promy",
+          "limity",
+          "pasy",
+          "gruntowe",
+          "poi_bary",
+          "poi_postoj",
+          "poi_uslugi",
+          "poi_kemping",
+          "ciekawe_atrakcje",
+          "ciekawe_krzyze",
+          "tlo_europa"
+        ]
       }
     }
   ],
