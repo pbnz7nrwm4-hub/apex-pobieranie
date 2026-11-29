@@ -32,18 +32,36 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 143,
-    "versionName": "0.3.143",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.143/apex-0.3.143.apk",
-    "bytes": 46180033,
-    "sha256": "5c581f3770d8966bd061e39942ceed1ae8928f038d610c50e48b224b0e735143",
+    "versionCode": 155,
+    "versionName": "0.3.155",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.155/apex-0.3.155.apk",
+    "bytes": 46197441,
+    "sha256": "914596cc57f06908deef4c63d3db0bb76fa5d216fd4d5f272a87a4a4a839a7bb",
     "zmiany": [
-      "Karta pogody z ikonami i opcją Pogoda w jeździe",
-      "Grubsza trasa z obwódką, mapa mniej spłaszczona przed zakrętem",
-      "Strzałka przyciągana do trasy"
+      "Test połączenia od razu pod „Skanuj kod” i z przyczyną braku odpowiedzi",
+      "Kod QR dla kolegi: tylko dodatek, własny klucz TomTom",
+      "Po skanie kodu Dodatek włącza się sam",
+      "Ekran nie przygasa podczas aktywnej trasy na baterii",
+      "Brama i garaż wstrzymane (ukryte w menu)",
+      "Szybszy zjazd z trasy: 60 m i 2,5 s oraz kierunek jazdy",
+      "Poprawka kąta skrętu (fałszywe „w lewo”)",
+      "Przełącznik budynków 3D i znacznik zakrętu na mapie"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.155",
+      "zmiany": [
+        "Test połączenia od razu pod „Skanuj kod” i z przyczyną braku odpowiedzi",
+        "Kod QR dla kolegi: tylko dodatek, własny klucz TomTom",
+        "Po skanie kodu Dodatek włącza się sam",
+        "Ekran nie przygasa podczas aktywnej trasy na baterii",
+        "Brama i garaż wstrzymane (ukryte w menu)",
+        "Szybszy zjazd z trasy: 60 m i 2,5 s oraz kierunek jazdy",
+        "Poprawka kąta skrętu (fałszywe „w lewo”)",
+        "Przełącznik budynków 3D i znacznik zakrętu na mapie"
+      ]
+    },
     {
       "versionName": "0.3.143",
       "zmiany": [
