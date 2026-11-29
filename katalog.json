@@ -32,23 +32,32 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 123,
-    "versionName": "0.3.123",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.123/apex-0.3.123.apk",
+    "versionCode": 133,
+    "versionName": "0.3.133",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.133/apex-0.3.133.apk",
     "bytes": 46179435,
-    "sha256": "bf8f1cd422c8730f5f1b42d2b6ab25c68d396487910473a3b97fd695c7aea501",
+    "sha256": "9980523af5c73a524cd7357a046ec9deb199267676d69afa8538511fcd199773",
     "zmiany": [
-      "Pasek trasy z miejscami po drodze stale na mapie (pion), opcja Ukryty/Widoczny",
-      "Mały pasek stanu z osobnymi ikonami GPS, Skrzynka, Telefon",
-      "Pogoda na trasie: kafel, przycisk w jeździe, miejscowości",
-      "Zmień trasę: warianty liczone równolegle, czytelniejszy ekran",
-      "Online: konkretny powód błędu",
-      "Miejsca w jeździe: pytanie Stacja, Jedzenie, Parking nie znika",
-      "Pętla w trybie Samochód: okno z pytaniem",
-      "Pytanie o wysłanie dziennika po awarii"
+      "Prędkość i prowadzenie bez opóźnienia: GPS na osobnym wątku, prędkość od razu na ekranie",
+      "Mapa jedzie płynnie między odczytami GPS i nie staje, gdy rdzeń liczy",
+      "Pasek trasy i szukanie stacji nie blokują prowadzenia",
+      "Przyciski plus/minus/◎ w poziomie pod kartą manewru, nie zasłaniają znaku limitu",
+      "Kierunek mapy na postoju bez obracania",
+      "Dziennik jazdy: pomiar opóźnień"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.133",
+      "zmiany": [
+        "Prędkość i prowadzenie bez opóźnienia: GPS na osobnym wątku, prędkość od razu na ekranie",
+        "Mapa jedzie płynnie między odczytami GPS i nie staje, gdy rdzeń liczy",
+        "Pasek trasy i szukanie stacji nie blokują prowadzenia",
+        "Przyciski plus/minus/◎ w poziomie pod kartą manewru, nie zasłaniają znaku limitu",
+        "Kierunek mapy na postoju bez obracania",
+        "Dziennik jazdy: pomiar opóźnień"
+      ]
+    },
     {
       "versionName": "0.3.123",
       "zmiany": [
