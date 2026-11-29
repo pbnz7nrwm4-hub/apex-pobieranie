@@ -62,23 +62,36 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 188,
-    "versionName": "0.3.188",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.188/apex-0.3.188.apk",
-    "bytes": 46264367,
-    "sha256": "dca84add1db8e593030956d1510356e3cb429e4a7c3101271ca4409dae3ec31f",
+    "versionCode": 203,
+    "versionName": "0.3.203",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.203/apex-0.3.203.apk",
+    "bytes": 46436015,
+    "sha256": "b915d7a5391737522f75f324cc9ab4b9cc69b5883e5579ee5280f25fa5678f8e",
     "zmiany": [
-      "Naprawiony błąd: poprzednia wersja w ogóle się nie uruchamiała. Teraz aplikacja startuje normalnie.",
-      "Korki: aplikacja sprawdza korki i zamknięte drogi na trasie w dwóch serwisach naraz (TomTom i HERE) i łączy wyniki. HERE zacznie działać po wpisaniu klucza w Ustawienia → Połączenia.",
-      "Godzina przyjazdu uwzględnia korki. Gdy dojedziesz później niż planowano, godzina robi się pomarańczowa (o kilka minut) albo czerwona (o ponad 15 minut). Gdy wcześniej, jest zielona.",
-      "Gdy na trasie jest korek, aplikacja pyta, czy jechać inną drogą, i pokazuje, ile minut to zaoszczędzi. Obie usługi muszą się zgadzać, żeby nie namawiać na objaźd bez sensu.",
-      "W Stan → Usługi widzisz, ile zapytań o korki zużyto w tym miesiącu. Nowe ustawienie „Korki: jak często sprawdzać” (Oszczędnie, Normalnie, Często).",
-      "Ekran przestaje się ściemniać, gdy tablet nie ma zasilania, dopóki go używasz (10 minut od ostatniego dotknięcia).",
-      "Po lewej stronie mapy w czasie jazdy jest pionowy pasek: pokazuje stacje paliw, parkingi i fotoradary, które masz przed sobą, z odległością i czasem dojazdu.",
-      "Mapy w domu pobierają się z Twojej Stacji, a poza domem z internetu."
+      "Kropka pozycji nie przesuwa się razem z mapą, gdy ją przeglądasz",
+      "Radar ma ciemne tło przy oddaleniu i sam się wyłącza, gdy ruszysz w trasę",
+      "Ustawienia uporządkowane w osiem działów, na górze wyszukiwarka i szybkie przełączniki",
+      "Punkty trasy: wszystkie rodzaje miejsc, także Ciekawe, oraz wyszukiwanie",
+      "Pasek z miejscami po lewej: wybierasz, co pokazywać (stacje, jedzenie znanych sieci, parkingi, fotoradary), a bliskie punkty łączą się w jedną ikonę z liczbą",
+      "Cel bez numeru domu: możesz wybrać skrzyżowanie wybranej ulicy z inną",
+      "Nowe menu w jeździe: duże Stacja, Parking i Jedzenie, a Zakończ trasę osobno, z potwierdzeniem",
+      "Nowy wygląd pogody z ikonami, mrozem i wiatrem"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.203",
+      "zmiany": [
+        "Kropka pozycji nie przesuwa się razem z mapą, gdy ją przeglądasz",
+        "Radar ma ciemne tło przy oddaleniu i sam się wyłącza, gdy ruszysz w trasę",
+        "Ustawienia uporządkowane w osiem działów, na górze wyszukiwarka i szybkie przełączniki",
+        "Punkty trasy: wszystkie rodzaje miejsc, także Ciekawe, oraz wyszukiwanie",
+        "Pasek z miejscami po lewej: wybierasz, co pokazywać (stacje, jedzenie znanych sieci, parkingi, fotoradary), a bliskie punkty łączą się w jedną ikonę z liczbą",
+        "Cel bez numeru domu: możesz wybrać skrzyżowanie wybranej ulicy z inną",
+        "Nowe menu w jeździe: duże Stacja, Parking i Jedzenie, a Zakończ trasę osobno, z potwierdzeniem",
+        "Nowy wygląd pogody z ikonami, mrozem i wiatrem"
+      ]
+    },
     {
       "versionName": "0.3.188",
       "zmiany": [
