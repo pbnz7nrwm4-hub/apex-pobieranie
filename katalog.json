@@ -84,18 +84,24 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 242,
-    "versionName": "0.3.242",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.242/apex-0.3.242.apk",
-    "bytes": 46469485,
-    "sha256": "d9f91c33a05c44770987a43c1bcc7eafb51058209cf63d866788d0d7a7d7cfc5",
+    "versionCode": 244,
+    "versionName": "0.3.244",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.244/apex-0.3.244.apk",
+    "bytes": 46485869,
+    "sha256": "432e9d349e0514f663d994a60635cbffbdf6b609455d7b038179b8b706ade185",
     "zmiany": [
-      "Nowa ikona motocykla zamiast roweru.",
-      "Znikła czerwona pinezka w rogu ekranu jazdy (pokazuje się dopiero, gdy przesuwasz podgląd trasy).",
-      "Kod dostępu dla kolegi: jasny komunikat, gdy kod daje same trasy online, a mapy pobiera się zwykłym sposobem."
+      "Apteki, szpitale, toalety, woda pitna, bankomaty i kempingi znowu pokazują się w Miejscach (są w nowej mapie Polski).",
+      "Okienko „Trasa z telefonu” nie wyskakuje już dla tras, które policzył sam tablet."
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.244",
+      "zmiany": [
+        "Apteki, szpitale, toalety, woda pitna, bankomaty i kempingi znowu pokazują się w Miejscach (są w nowej mapie Polski).",
+        "Okienko „Trasa z telefonu” nie wyskakuje już dla tras, które policzył sam tablet."
+      ]
+    },
     {
       "versionName": "0.3.242",
       "zmiany": [
@@ -302,18 +308,6 @@
         "Pasek dolny: dotknięcie przełącza cel i następny punkt",
         "Krętość w planowaniu pętli i opisy pól w Połączeniach",
         "Pływający przycisk Uwaga, potwierdzenie wysłania uwagi"
-      ]
-    },
-    {
-      "versionName": "0.3.60",
-      "zmiany": [
-        "Odcinkowy pomiar prędkości: średnia, limit i długość do końca, ostrzeżenie głosowe",
-        "Przyciski + i − do przybliżania mapy, nazwa ulicy na karcie manewru przesuwa się zamiast być ucięta",
-        "Wiadomości z iPhone'a: treść w komunikacie z przyciskiem Czytaj, lista na górze ekranu Telefon, także inne aplikacje",
-        "Jasność ręczna działa na Navitelu, motyw Noc i tryb Słońce spójne w menu",
-        "Pętla liczy się równolegle, krótsze czekanie",
-        "Opisy przy ustawieniach, przycisk Audyt wyglądu",
-        "Zgłoś uwagę, Co nowego, Inna trasa w jeździe, wspólna trasa w Ekipie, adresy najbliższej ulicy, promy i tunele"
       ]
     }
   ],
