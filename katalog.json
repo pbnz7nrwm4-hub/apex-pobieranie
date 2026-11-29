@@ -62,21 +62,36 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 161,
-    "versionName": "0.3.161",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.161/apex-0.3.161.apk",
-    "bytes": 46213821,
-    "sha256": "98ab1eca66e7ef53ae3c7bc1c9877af6b5dfc726e96c6bf9f91438c1208cd37e",
+    "versionCode": 172,
+    "versionName": "0.3.172",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.172/apex-0.3.172.apk",
+    "bytes": 46230209,
+    "sha256": "0525128ac167bd3d4be002c99bdf175584d280da0a453144471fd8cfa4a11bb3",
     "zmiany": [
-      "Poprawki z audytu wyglądu: ciemna klawiatura w nocy, ikony w Funkcjach i Miejscach, pełne opisy",
-      "Mapy: bez zbędnego „Spróbuj ponownie”, mniejszy przycisk Usuń",
-      "O programie: numer wersji aplikacji",
-      "Przyciski zoomu nad paskiem „Dokąd jedziemy?”",
-      "Połączenia: Zapisz tylko po „Wpisz ręcznie”",
-      "Audyt wysyła wszystkie arkusze, bez zasłaniających kart"
+      "Radar opadów (przycisk Radar na mapie, animacja 2 h, RainViewer, online)",
+      "Pogoda na trasie jak na Tab5: pasek ostrzeżenia, kafle, pasek trasy z opadami",
+      "Ciekawe: kafelek w Miejscach, zdjęcia, w bok X km, Pokaż na mapie",
+      "Znak ograniczenia pulsuje kolorem w swoim kwadracie",
+      "Zmień trasę: strzałka pozycji znika, czytelna etykieta czasu",
+      "Komunikaty błędów z dodatku z przyczyną; test połączenia pokazuje silnik tras i Stację",
+      "Gdy trasa wraca offline, karta z przyczyną na 20 s",
+      "Czekanie na silnik tras 25 s"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.172",
+      "zmiany": [
+        "Radar opadów (przycisk Radar na mapie, animacja 2 h, RainViewer, online)",
+        "Pogoda na trasie jak na Tab5: pasek ostrzeżenia, kafle, pasek trasy z opadami",
+        "Ciekawe: kafelek w Miejscach, zdjęcia, w bok X km, Pokaż na mapie",
+        "Znak ograniczenia pulsuje kolorem w swoim kwadracie",
+        "Zmień trasę: strzałka pozycji znika, czytelna etykieta czasu",
+        "Komunikaty błędów z dodatku z przyczyną; test połączenia pokazuje silnik tras i Stację",
+        "Gdy trasa wraca offline, karta z przyczyną na 20 s",
+        "Czekanie na silnik tras 25 s"
+      ]
+    },
     {
       "versionName": "0.3.161",
       "zmiany": [
