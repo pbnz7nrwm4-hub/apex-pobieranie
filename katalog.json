@@ -32,23 +32,22 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 155,
-    "versionName": "0.3.155",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.155/apex-0.3.155.apk",
+    "versionCode": 157,
+    "versionName": "0.3.157",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.157/apex-0.3.157.apk",
     "bytes": 46197441,
-    "sha256": "914596cc57f06908deef4c63d3db0bb76fa5d216fd4d5f272a87a4a4a839a7bb",
+    "sha256": "f444ff4c0f4a16bd1a75296533a45da087228d0e896049bda3682e0728743228",
     "zmiany": [
-      "Test połączenia od razu pod „Skanuj kod” i z przyczyną braku odpowiedzi",
-      "Kod QR dla kolegi: tylko dodatek, własny klucz TomTom",
-      "Po skanie kodu Dodatek włącza się sam",
-      "Ekran nie przygasa podczas aktywnej trasy na baterii",
-      "Brama i garaż wstrzymane (ukryte w menu)",
-      "Szybszy zjazd z trasy: 60 m i 2,5 s oraz kierunek jazdy",
-      "Poprawka kąta skrętu (fałszywe „w lewo”)",
-      "Przełącznik budynków 3D i znacznik zakrętu na mapie"
+      "Czytelny pasek stanu w prawym górnym rogu (GPS, motocykl, telefon, bateria) na jasnej mapie"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.157",
+      "zmiany": [
+        "Czytelny pasek stanu w prawym górnym rogu (GPS, motocykl, telefon, bateria) na jasnej mapie"
+      ]
+    },
     {
       "versionName": "0.3.155",
       "zmiany": [
