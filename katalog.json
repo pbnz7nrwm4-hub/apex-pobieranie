@@ -32,21 +32,32 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 133,
-    "versionName": "0.3.133",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.133/apex-0.3.133.apk",
-    "bytes": 46179435,
-    "sha256": "9980523af5c73a524cd7357a046ec9deb199267676d69afa8538511fcd199773",
+    "versionCode": 140,
+    "versionName": "0.3.140",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.140/apex-0.3.140.apk",
+    "bytes": 46179431,
+    "sha256": "4f110ce63ccd25a65056d7292bb83d65fc6b7ffe52aa2dbb093cb2990ef76f57",
     "zmiany": [
-      "Prędkość i prowadzenie bez opóźnienia: GPS na osobnym wątku, prędkość od razu na ekranie",
-      "Mapa jedzie płynnie między odczytami GPS i nie staje, gdy rdzeń liczy",
-      "Pasek trasy i szukanie stacji nie blokują prowadzenia",
-      "Przyciski plus/minus/◎ w poziomie pod kartą manewru, nie zasłaniają znaku limitu",
-      "Kierunek mapy na postoju bez obracania",
-      "Dziennik jazdy: pomiar opóźnień"
+      "Ostrzeżenie o fotoradarze i zdarzeniach jako kompaktowa karta (ikona, odległość, Zamknij)",
+      "Mapa w jeździe bliżej w mieście, czytelniejsza",
+      "Limit i prędkość w prawym górnym rogu, większe (poziomo)",
+      "Ostrzeżenia migają płynnie",
+      "Przy mecie nazwa celu zamiast ulicy pod kołami",
+      "Numery dróg w kolorach wg rodzaju (po przebudowie map)"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.140",
+      "zmiany": [
+        "Ostrzeżenie o fotoradarze i zdarzeniach jako kompaktowa karta (ikona, odległość, Zamknij)",
+        "Mapa w jeździe bliżej w mieście, czytelniejsza",
+        "Limit i prędkość w prawym górnym rogu, większe (poziomo)",
+        "Ostrzeżenia migają płynnie",
+        "Przy mecie nazwa celu zamiast ulicy pod kołami",
+        "Numery dróg w kolorach wg rodzaju (po przebudowie map)"
+      ]
+    },
     {
       "versionName": "0.3.133",
       "zmiany": [
