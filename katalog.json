@@ -302,5 +302,13 @@
       ]
     }
   ],
-  "zaproszenia": "https://kronika.tail45d841.ts.net"
+  "zaproszenia": "https://kronika.tail45d841.ts.net",
+  "powiaty": {
+    "url": "https://raw.githubusercontent.com/pbnz7nrwm4-hub/apex-pobieranie/main/powiaty.json",
+    "bytes": 307199,
+    "sha256": "7572267a543c46c845f4de9654b1cd6e91d4e3cc8507abc512d076a89023d728",
+    "data": "2026-11-29",
+    "liczba": 380,
+    "opis": "Granice powiatów Polski (OSM, admin_level=6, ODbL), uproszczone do ok. 300 KB; pola teryt (4 cyfry, kod powiatu jak w IMGW) i nazwa"
+  }
 }
