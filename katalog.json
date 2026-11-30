@@ -84,23 +84,36 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 248,
-    "versionName": "0.3.248",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.248/apex-0.3.248.apk",
-    "bytes": 46502253,
-    "sha256": "2fca5eb47ef3a61fffde315113c701a108e5ce0771a0aa7f16875d99f0437ddf",
+    "versionCode": 258,
+    "versionName": "0.3.258",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.258/apex-0.3.258.apk",
+    "bytes": 46542989,
+    "sha256": "53e3d1b9c24fb59b02bd242aee51b3a4fc42d32effbfa55b68bde53d3f1d9758",
     "zmiany": [
-      "Przed liczeniem trasy wybierasz styl jazdy i co omijać",
-      "Objazd i inna trasa: obie trasy widać na mapie, wybierasz sam, jest Cofnij",
-      "Mapę można oddalić dużo bardziej i nie wraca sama, nowy przycisk Cała trasa",
-      "Radar opadów z nowego źródła, z prognozą",
-      "Stacje wzdłuż trasy, apteki i szukanie adresu działają szybciej",
-      "Osobny ekran Ulubione z przyciskiem Dodaj ulubione",
-      "Podgląd trasy z nazwami miejscowości",
-      "Korki: częstość sprawdzania dobiera się sama"
+      "Korki widać już na podglądzie trasy, przed ruszeniem",
+      "Szybsze przeliczanie trasy po zjechaniu z niej: wynik pokazuje się od razu, a strzałka stoi tam, gdzie naprawdę jesteś",
+      "Szukanie miejsc rozumie odmianę i krótkie słowa, np. „apteka w Katowicach”, „starostwo w Będzinie”, i znajduje je mimo literówki",
+      "Do wyboru klawiatura Apex albo systemowa; polskie litery pod przytrzymaniem litery, z podpowiedzią na klawiszu",
+      "Pole prędkości robi się czerwone dopiero 5 km/h ponad limitem; wartość można zmienić w ustawieniach",
+      "Skręty tylko tam, gdzie naprawdę jest skrzyżowanie, bez fałszywych i powtórzonych na łukach (dotyczy tras liczonych w telefonie)",
+      "Zapowiedź skrętu zależy od prędkości: przy szybszej jeździe pada wcześniej",
+      "Przyciski mapy nie zasłaniają znaku ograniczenia i kropli radaru"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.258",
+      "zmiany": [
+        "Korki widać już na podglądzie trasy, przed ruszeniem",
+        "Szybsze przeliczanie trasy po zjechaniu z niej: wynik pokazuje się od razu, a strzałka stoi tam, gdzie naprawdę jesteś",
+        "Szukanie miejsc rozumie odmianę i krótkie słowa, np. „apteka w Katowicach”, „starostwo w Będzinie”, i znajduje je mimo literówki",
+        "Do wyboru klawiatura Apex albo systemowa; polskie litery pod przytrzymaniem litery, z podpowiedzią na klawiszu",
+        "Pole prędkości robi się czerwone dopiero 5 km/h ponad limitem; wartość można zmienić w ustawieniach",
+        "Skręty tylko tam, gdzie naprawdę jest skrzyżowanie, bez fałszywych i powtórzonych na łukach (dotyczy tras liczonych w telefonie)",
+        "Zapowiedź skrętu zależy od prędkości: przy szybszej jeździe pada wcześniej",
+        "Przyciski mapy nie zasłaniają znaku ograniczenia i kropli radaru"
+      ]
+    },
     {
       "versionName": "0.3.248",
       "zmiany": [
@@ -304,16 +317,6 @@
       "zmiany": [
         "Naprawione sprawdzanie aktualizacji, gdy ustawiony jest adres Stacji",
         "Pole opisu pól w Połączeniach i krótsze menu na telefonie bez zmian"
-      ]
-    },
-    {
-      "versionName": "0.3.81",
-      "zmiany": [
-        "Liczenie trasy online przez dodatek w domu, z zapasem offline",
-        "Drzewa w lasach i parkach (Funkcje: Drzewa na mapie)",
-        "Ikony stacji w pasku dolnym rosną przy zbliżaniu",
-        "Dotknięcie znaku limitu pokazuje źródło limitu i pozycję, z przyciskiem zgłoszenia błędu",
-        "Rozszerzony audyt wyglądu o powiadomienia"
       ]
     }
   ],
