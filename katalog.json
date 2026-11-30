@@ -84,17 +84,36 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 244,
-    "versionName": "0.3.244",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.244/apex-0.3.244.apk",
-    "bytes": 46485869,
-    "sha256": "432e9d349e0514f663d994a60635cbffbdf6b609455d7b038179b8b706ade185",
+    "versionCode": 248,
+    "versionName": "0.3.248",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.248/apex-0.3.248.apk",
+    "bytes": 46502253,
+    "sha256": "2fca5eb47ef3a61fffde315113c701a108e5ce0771a0aa7f16875d99f0437ddf",
     "zmiany": [
-      "Apteki, szpitale, toalety, woda pitna, bankomaty i kempingi znowu pokazują się w Miejscach (są w nowej mapie Polski).",
-      "Okienko „Trasa z telefonu” nie wyskakuje już dla tras, które policzył sam tablet."
+      "Przed liczeniem trasy wybierasz styl jazdy i co omijać",
+      "Objazd i inna trasa: obie trasy widać na mapie, wybierasz sam, jest Cofnij",
+      "Mapę można oddalić dużo bardziej i nie wraca sama, nowy przycisk Cała trasa",
+      "Radar opadów z nowego źródła, z prognozą",
+      "Stacje wzdłuż trasy, apteki i szukanie adresu działają szybciej",
+      "Osobny ekran Ulubione z przyciskiem Dodaj ulubione",
+      "Podgląd trasy z nazwami miejscowości",
+      "Korki: częstość sprawdzania dobiera się sama"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.248",
+      "zmiany": [
+        "Przed liczeniem trasy wybierasz styl jazdy i co omijać",
+        "Objazd i inna trasa: obie trasy widać na mapie, wybierasz sam, jest Cofnij",
+        "Mapę można oddalić dużo bardziej i nie wraca sama, nowy przycisk Cała trasa",
+        "Radar opadów z nowego źródła, z prognozą",
+        "Stacje wzdłuż trasy, apteki i szukanie adresu działają szybciej",
+        "Osobny ekran Ulubione z przyciskiem Dodaj ulubione",
+        "Podgląd trasy z nazwami miejscowości",
+        "Korki: częstość sprawdzania dobiera się sama"
+      ]
+    },
     {
       "versionName": "0.3.244",
       "zmiany": [
@@ -295,19 +314,6 @@
         "Ikony stacji w pasku dolnym rosną przy zbliżaniu",
         "Dotknięcie znaku limitu pokazuje źródło limitu i pozycję, z przyciskiem zgłoszenia błędu",
         "Rozszerzony audyt wyglądu o powiadomienia"
-      ]
-    },
-    {
-      "versionName": "0.3.75",
-      "zmiany": [
-        "Naprawiona pętla komunikatu głosowego „za 100 metrów skręć”",
-        "Adres Stacji działa też po http w sieci domowej, z zaufaniem do jej certyfikatu",
-        "Osobne okno Wiadomości, powiadomienia z własnego telefonu z wyborem aplikacji",
-        "Pogoda wzdłuż trasy bezpośrednio z Open-Meteo",
-        "Ustawienia ze Stacji pobierane automatycznie po wpisaniu jej adresu",
-        "Pasek dolny: dotknięcie przełącza cel i następny punkt",
-        "Krętość w planowaniu pętli i opisy pól w Połączeniach",
-        "Pływający przycisk Uwaga, potwierdzenie wysłania uwagi"
       ]
     }
   ],
