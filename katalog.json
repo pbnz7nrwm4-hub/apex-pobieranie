@@ -85,21 +85,32 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 289,
-    "versionName": "0.3.289",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.289/apex-0.3.289.apk",
-    "bytes": 46608845,
-    "sha256": "5c031ee0de4a775ea40d06f8e77415a52002f7e8273f00cec69e35110f9b9b67",
+    "versionCode": 293,
+    "versionName": "0.3.293",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.293/apex-0.3.293.apk",
+    "bytes": 42121965,
+    "sha256": "98ba788230fbc2313deb05a62281ec43d838879b87538bf79cd6124ad1c2e6c8",
     "zmiany": [
-      "Koniec zawieszania ekranu po wybraniu celu bez GPS",
-      "Nowa mapa przełącza się płynniej, bez zacinania ekranu",
-      "Szybsze szukanie adresów: najpierw dokładne wyniki, literówki dopiero gdy nic nie pasuje",
-      "Aplikacja zapisuje błędy i zawieszenia, żeby można je było znaleźć (Pomoc → Wyślij dziennik)",
-      "Poprawki: ustawienie Korki, kopia ustawień w trybie Oba, radar w tle, adres domowy, pojazd w grupie",
-      "Mapa z domu nie pobiera się drugi raz, gdy jest już zainstalowana"
+      "Szybsze szukanie adresów i miejsc: rdzeń aplikacji działa teraz z pełną optymalizacją",
+      "Szybszy powrót na trasę po zjechaniu z niej",
+      "Pasek trasy nie liczy już adresów, które nie są pokazywane",
+      "Objazd i inna trasa nie zacinają ekranu",
+      "Aplikacja sprząta niedokończone pobieranie map i oszczędza baterię (jasność ekranu)",
+      "Mniej zawieszeń i szybsze czytanie mapy"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.293",
+      "zmiany": [
+        "Szybsze szukanie adresów i miejsc: rdzeń aplikacji działa teraz z pełną optymalizacją",
+        "Szybszy powrót na trasę po zjechaniu z niej",
+        "Pasek trasy nie liczy już adresów, które nie są pokazywane",
+        "Objazd i inna trasa nie zacinają ekranu",
+        "Aplikacja sprząta niedokończone pobieranie map i oszczędza baterię (jasność ekranu)",
+        "Mniej zawieszeń i szybsze czytanie mapy"
+      ]
+    },
     {
       "versionName": "0.3.289",
       "zmiany": [
@@ -304,19 +315,6 @@
         "Przyciski plus/minus/◎ w poziomie pod kartą manewru, nie zasłaniają znaku limitu",
         "Kierunek mapy na postoju bez obracania",
         "Dziennik jazdy: pomiar opóźnień"
-      ]
-    },
-    {
-      "versionName": "0.3.123",
-      "zmiany": [
-        "Pasek trasy z miejscami po drodze stale na mapie (pion), opcja Ukryty/Widoczny",
-        "Mały pasek stanu z osobnymi ikonami GPS, Skrzynka, Telefon",
-        "Pogoda na trasie: kafel, przycisk w jeździe, miejscowości",
-        "Zmień trasę: warianty liczone równolegle, czytelniejszy ekran",
-        "Online: konkretny powód błędu",
-        "Miejsca w jeździe: pytanie Stacja, Jedzenie, Parking nie znika",
-        "Pętla w trybie Samochód: okno z pytaniem",
-        "Pytanie o wysłanie dziennika po awarii"
       ]
     }
   ],
