@@ -85,22 +85,36 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 297,
-    "versionName": "0.3.297",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.297/apex-0.3.297.apk",
-    "bytes": 42138389,
-    "sha256": "c9a2c555cba658bc0f9211461e342152c075a8f79973cbad0e4ad1f9ea32c84a",
+    "versionCode": 300,
+    "versionName": "0.3.300",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.300/apex-0.3.300.apk",
+    "bytes": 42139082,
+    "sha256": "51017cbf71c14dc03cb7c9670b88aebbf710c5f9d1d547874d94a04bb3f87b72",
     "zmiany": [
-      "Pobieranie map jest odporniejsze: ponawia z coraz dłuższą przerwą, wznawia rozpakowanie po zerwaniu sieci i nie zaczyna sumy od nowa",
-      "Ręczna aktualizacja mapy nie ma już limitu 10 minut (Android 14+)",
-      "Ekipa działa dalej po zamknięciu aplikacji przez system",
-      "Aplikacja pamięta objazdy i blokady po restarcie",
-      "Prędkość z GPS nie skacze przy słabym sygnale",
-      "Szybsze otwieranie kart tras, szybsze Ciekawe i Punkty trasy",
-      "Klucz dodatku zapisany bezpieczniej, zaproszenia do Ekipy z obcego serwera pokazują ostrzeżenie"
+      "Start trasy w 3 dotknięcia: po wyborze celu od razu widać trasę w zapamiętanym stylu",
+      "Na mapie pasek „Brak GPS”, gdy nie ma sygnału",
+      "Alarm upadku jest teraz ponad wiadomościami i połączeniami",
+      "Większe przyciski (min. 64 dp), przyciski zoomu i radaru chowają się same po 5 s",
+      "Efekt wciśnięcia i krótka wibracja na przyciskach",
+      "Jaśniejsza trasa i drogi nocą, drogi kolorowane wg krętości",
+      "Mapa w pełnym słońcu bardziej czytelna, wysoki kontrast także w ustawieniach i szukaniu",
+      "Prostsze ustawienia: narzędzia dla twórcy ukryte (7 dotknięć numeru wersji), „Omijaj” jako przełączniki"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.300",
+      "zmiany": [
+        "Start trasy w 3 dotknięcia: po wyborze celu od razu widać trasę w zapamiętanym stylu",
+        "Na mapie pasek „Brak GPS”, gdy nie ma sygnału",
+        "Alarm upadku jest teraz ponad wiadomościami i połączeniami",
+        "Większe przyciski (min. 64 dp), przyciski zoomu i radaru chowają się same po 5 s",
+        "Efekt wciśnięcia i krótka wibracja na przyciskach",
+        "Jaśniejsza trasa i drogi nocą, drogi kolorowane wg krętości",
+        "Mapa w pełnym słońcu bardziej czytelna, wysoki kontrast także w ustawieniach i szukaniu",
+        "Prostsze ustawienia: narzędzia dla twórcy ukryte (7 dotknięć numeru wersji), „Omijaj” jako przełączniki"
+      ]
+    },
     {
       "versionName": "0.3.297",
       "zmiany": [
@@ -306,17 +320,6 @@
         "Karta pogody z ikonami i opcją Pogoda w jeździe",
         "Grubsza trasa z obwódką, mapa mniej spłaszczona przed zakrętem",
         "Strzałka przyciągana do trasy"
-      ]
-    },
-    {
-      "versionName": "0.3.140",
-      "zmiany": [
-        "Ostrzeżenie o fotoradarze i zdarzeniach jako kompaktowa karta (ikona, odległość, Zamknij)",
-        "Mapa w jeździe bliżej w mieście, czytelniejsza",
-        "Limit i prędkość w prawym górnym rogu, większe (poziomo)",
-        "Ostrzeżenia migają płynnie",
-        "Przy mecie nazwa celu zamiast ulicy pod kołami",
-        "Numery dróg w kolorach wg rodzaju (po przebudowie map)"
       ]
     }
   ],
