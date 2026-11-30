@@ -85,23 +85,28 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 300,
-    "versionName": "0.3.300",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.300/apex-0.3.300.apk",
-    "bytes": 42139082,
-    "sha256": "51017cbf71c14dc03cb7c9670b88aebbf710c5f9d1d547874d94a04bb3f87b72",
+    "versionCode": 302,
+    "versionName": "0.3.302",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.302/apex-0.3.302.apk",
+    "bytes": 42140650,
+    "sha256": "ac6092b2dd697e131f6355ca474edf33d9b09f49dc25c7b986eb0f36239f3e7e",
     "zmiany": [
-      "Start trasy w 3 dotknięcia: po wyborze celu od razu widać trasę w zapamiętanym stylu",
-      "Na mapie pasek „Brak GPS”, gdy nie ma sygnału",
-      "Alarm upadku jest teraz ponad wiadomościami i połączeniami",
-      "Większe przyciski (min. 64 dp), przyciski zoomu i radaru chowają się same po 5 s",
-      "Efekt wciśnięcia i krótka wibracja na przyciskach",
-      "Jaśniejsza trasa i drogi nocą, drogi kolorowane wg krętości",
-      "Mapa w pełnym słońcu bardziej czytelna, wysoki kontrast także w ustawieniach i szukaniu",
-      "Prostsze ustawienia: narzędzia dla twórcy ukryte (7 dotknięć numeru wersji), „Omijaj” jako przełączniki"
+      "Objazdy przy korkach działają też daleko od miejsca startu i na krótkich odcinkach dróg",
+      "Powrót na trasę po zjechaniu jest szybszy, gdy masz zakaz szutrów, a stara trasa ich nie zawiera",
+      "Gdy telefon nie policzy trasy po zjechaniu, bierze wynik z serwera",
+      "Aplikacja nie zamyka się już przy błędzie w rdzeniu tras"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.302",
+      "zmiany": [
+        "Objazdy przy korkach działają też daleko od miejsca startu i na krótkich odcinkach dróg",
+        "Powrót na trasę po zjechaniu jest szybszy, gdy masz zakaz szutrów, a stara trasa ich nie zawiera",
+        "Gdy telefon nie policzy trasy po zjechaniu, bierze wynik z serwera",
+        "Aplikacja nie zamyka się już przy błędzie w rdzeniu tras"
+      ]
+    },
     {
       "versionName": "0.3.300",
       "zmiany": [
@@ -312,14 +317,6 @@
         "Szybszy zjazd z trasy: 60 m i 2,5 s oraz kierunek jazdy",
         "Poprawka kąta skrętu (fałszywe „w lewo”)",
         "Przełącznik budynków 3D i znacznik zakrętu na mapie"
-      ]
-    },
-    {
-      "versionName": "0.3.143",
-      "zmiany": [
-        "Karta pogody z ikonami i opcją Pogoda w jeździe",
-        "Grubsza trasa z obwódką, mapa mniej spłaszczona przed zakrętem",
-        "Strzałka przyciągana do trasy"
       ]
     }
   ],
