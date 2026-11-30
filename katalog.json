@@ -84,23 +84,32 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 258,
-    "versionName": "0.3.258",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.258/apex-0.3.258.apk",
-    "bytes": 46542989,
-    "sha256": "53e3d1b9c24fb59b02bd242aee51b3a4fc42d32effbfa55b68bde53d3f1d9758",
+    "versionCode": 266,
+    "versionName": "0.3.266",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.266/apex-0.3.266.apk",
+    "bytes": 46543309,
+    "sha256": "fda72f9ee018856b735d5a1dac44b7a14a249fad844143af58e960116f2807be",
     "zmiany": [
-      "Korki widać już na podglądzie trasy, przed ruszeniem",
-      "Szybsze przeliczanie trasy po zjechaniu z niej: wynik pokazuje się od razu, a strzałka stoi tam, gdzie naprawdę jesteś",
-      "Szukanie miejsc rozumie odmianę i krótkie słowa, np. „apteka w Katowicach”, „starostwo w Będzinie”, i znajduje je mimo literówki",
-      "Do wyboru klawiatura Apex albo systemowa; polskie litery pod przytrzymaniem litery, z podpowiedzią na klawiszu",
-      "Pole prędkości robi się czerwone dopiero 5 km/h ponad limitem; wartość można zmienić w ustawieniach",
-      "Skręty tylko tam, gdzie naprawdę jest skrzyżowanie, bez fałszywych i powtórzonych na łukach (dotyczy tras liczonych w telefonie)",
-      "Zapowiedź skrętu zależy od prędkości: przy szybszej jeździe pada wcześniej",
-      "Przyciski mapy nie zasłaniają znaku ograniczenia i kropli radaru"
+      "Pogoda na trasie pobiera się od razu po wyznaczeniu trasy, także bez GPS, i nie wisi już na „Pobieram prognozę…”",
+      "W menu jazdy nie znikają kafelki Dom, Pogoda, Ustawienia i Zgłoś uwagę",
+      "Przy prędkości na czerwono nowy wybór „Własny”: zapas od 0 do 30 km/h dużymi przyciskami plus i minus",
+      "Klawiaturę i prędkość na czerwono da się znaleźć w szukaniu ustawień",
+      "Szybsze szukanie miejsc",
+      "Kafelek „Ciekawe” jest zawsze widoczny; gdy mapa nie ma bazy ciekawych miejsc, mówi, że potrzebna jest nowa mapa"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.266",
+      "zmiany": [
+        "Pogoda na trasie pobiera się od razu po wyznaczeniu trasy, także bez GPS, i nie wisi już na „Pobieram prognozę…”",
+        "W menu jazdy nie znikają kafelki Dom, Pogoda, Ustawienia i Zgłoś uwagę",
+        "Przy prędkości na czerwono nowy wybór „Własny”: zapas od 0 do 30 km/h dużymi przyciskami plus i minus",
+        "Klawiaturę i prędkość na czerwono da się znaleźć w szukaniu ustawień",
+        "Szybsze szukanie miejsc",
+        "Kafelek „Ciekawe” jest zawsze widoczny; gdy mapa nie ma bazy ciekawych miejsc, mówi, że potrzebna jest nowa mapa"
+      ]
+    },
     {
       "versionName": "0.3.258",
       "zmiany": [
@@ -310,13 +319,6 @@
         "Ekran Zmień trasę: warianty na górze",
         "Pola wpisywania wyraźniejsze, skrót Uwaga nie zasłania przycisków",
         "Mapy: pokazuje mapę w użyciu i powód, gdy nie da się jej włączyć"
-      ]
-    },
-    {
-      "versionName": "0.3.84",
-      "zmiany": [
-        "Naprawione sprawdzanie aktualizacji, gdy ustawiony jest adres Stacji",
-        "Pole opisu pól w Połączeniach i krótsze menu na telefonie bez zmian"
       ]
     }
   ],
