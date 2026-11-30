@@ -85,19 +85,28 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 302,
-    "versionName": "0.3.302",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.302/apex-0.3.302.apk",
-    "bytes": 42140650,
-    "sha256": "ac6092b2dd697e131f6355ca474edf33d9b09f49dc25c7b986eb0f36239f3e7e",
+    "versionCode": 309,
+    "versionName": "0.3.309",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.309/apex-0.3.309.apk",
+    "bytes": 42159946,
+    "sha256": "9b765d32f8461c9600f8f792c904750c7c6bfb9b793af101d8f8da1d2fd8f4f9",
     "zmiany": [
-      "Objazdy przy korkach działają też daleko od miejsca startu i na krótkich odcinkach dróg",
-      "Powrót na trasę po zjechaniu jest szybszy, gdy masz zakaz szutrów, a stara trasa ich nie zawiera",
-      "Gdy telefon nie policzy trasy po zjechaniu, bierze wynik z serwera",
-      "Aplikacja nie zamyka się już przy błędzie w rdzeniu tras"
+      "Przy ustawieniu „Oba” pojazd (motocykl/samochód) wybierasz od razu w podglądzie trasy",
+      "Trasa startuje w stronę, w którą jedziesz, zamiast zawracać do skrzyżowania za plecami",
+      "Opóźnienie z korków liczone gęsto wzdłuż Twojej trasy, nie na skrót TomToma",
+      "Naprawiony błąd, przez który niektóre cele (np. w Katowicach czy Łodzi) uchodziły za nieosiągalne po zakazach skrętu"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.309",
+      "zmiany": [
+        "Przy ustawieniu „Oba” pojazd (motocykl/samochód) wybierasz od razu w podglądzie trasy",
+        "Trasa startuje w stronę, w którą jedziesz, zamiast zawracać do skrzyżowania za plecami",
+        "Opóźnienie z korków liczone gęsto wzdłuż Twojej trasy, nie na skrót TomToma",
+        "Naprawiony błąd, przez który niektóre cele (np. w Katowicach czy Łodzi) uchodziły za nieosiągalne po zakazach skrętu"
+      ]
+    },
     {
       "versionName": "0.3.302",
       "zmiany": [
@@ -304,19 +313,6 @@
       "versionName": "0.3.157",
       "zmiany": [
         "Czytelny pasek stanu w prawym górnym rogu (GPS, motocykl, telefon, bateria) na jasnej mapie"
-      ]
-    },
-    {
-      "versionName": "0.3.155",
-      "zmiany": [
-        "Test połączenia od razu pod „Skanuj kod” i z przyczyną braku odpowiedzi",
-        "Kod QR dla kolegi: tylko dodatek, własny klucz TomTom",
-        "Po skanie kodu Dodatek włącza się sam",
-        "Ekran nie przygasa podczas aktywnej trasy na baterii",
-        "Brama i garaż wstrzymane (ukryte w menu)",
-        "Szybszy zjazd z trasy: 60 m i 2,5 s oraz kierunek jazdy",
-        "Poprawka kąta skrętu (fałszywe „w lewo”)",
-        "Przełącznik budynków 3D i znacznik zakrętu na mapie"
       ]
     }
   ],
