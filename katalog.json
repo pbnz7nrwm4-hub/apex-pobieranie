@@ -85,21 +85,32 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 266,
-    "versionName": "0.3.266",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.266/apex-0.3.266.apk",
+    "versionCode": 276,
+    "versionName": "0.3.276",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.276/apex-0.3.276.apk",
     "bytes": 46543309,
-    "sha256": "fda72f9ee018856b735d5a1dac44b7a14a249fad844143af58e960116f2807be",
+    "sha256": "c052db26170e8b3027dbfbeb0dc7d93cce8b90eb27e6308156759e13c4f3c028",
     "zmiany": [
-      "Pogoda na trasie pobiera się od razu po wyznaczeniu trasy, także bez GPS, i nie wisi już na „Pobieram prognozę…”",
-      "W menu jazdy nie znikają kafelki Dom, Pogoda, Ustawienia i Zgłoś uwagę",
-      "Przy prędkości na czerwono nowy wybór „Własny”: zapas od 0 do 30 km/h dużymi przyciskami plus i minus",
-      "Klawiaturę i prędkość na czerwono da się znaleźć w szukaniu ustawień",
-      "Szybsze szukanie miejsc",
-      "Kafelek „Ciekawe” jest zawsze widoczny; gdy mapa nie ma bazy ciekawych miejsc, mówi, że potrzebna jest nowa mapa"
+      "Mapy: jeden prosty ekran. Widzisz, jaką mapę masz, czy jest nowsza, i jeden przycisk „Pobierz i włącz”",
+      "Nowa mapa włącza się sama po pobraniu. Wcześniej pobrana mapa nie włączała się wcale",
+      "Podczas pobierania mapy widać pasek i każdy etap, a przy błędzie konkretny powód",
+      "Mapy nie pobierają się już same w tle, tylko gdy naciśniesz przycisk",
+      "„Trasa z telefonu” pojawia się jako mała karta na mapie i tylko dla trasy naprawdę wysłanej z telefonu",
+      "W „O programie” widać, która mapa jest używana"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.276",
+      "zmiany": [
+        "Mapy: jeden prosty ekran. Widzisz, jaką mapę masz, czy jest nowsza, i jeden przycisk „Pobierz i włącz”",
+        "Nowa mapa włącza się sama po pobraniu. Wcześniej pobrana mapa nie włączała się wcale",
+        "Podczas pobierania mapy widać pasek i każdy etap, a przy błędzie konkretny powód",
+        "Mapy nie pobierają się już same w tle, tylko gdy naciśniesz przycisk",
+        "„Trasa z telefonu” pojawia się jako mała karta na mapie i tylko dla trasy naprawdę wysłanej z telefonu",
+        "W „O programie” widać, która mapa jest używana"
+      ]
+    },
     {
       "versionName": "0.3.266",
       "zmiany": [
@@ -308,18 +319,6 @@
         "Pogoda na trasie jako karty z ikonami, kilometrem, godziną, deszczem i wiatrem",
         "Chowanie przycisków w jeździe po 5 lub 10 s (Ekran, dźwięk, zasilanie)",
         "Dziennik: pomiar płynności i ostatnie zdarzenia dołączane do Zgłoś uwagę"
-      ]
-    },
-    {
-      "versionName": "0.3.90",
-      "zmiany": [
-        "Parowanie jednym kodem QR ze Stacji (adres, klucz i dodatek bez wpisywania)",
-        "Kopia ulubionych i tras oraz ceny paliw ze Stacji",
-        "Spotkanie w środku drogi dla ekipy i zmiana zbiórki",
-        "Przejechane drogi: nowe kilometry w pętlach, import GPX",
-        "Ekran Zmień trasę: warianty na górze",
-        "Pola wpisywania wyraźniejsze, skrót Uwaga nie zasłania przycisków",
-        "Mapy: pokazuje mapę w użyciu i powód, gdy nie da się jej włączyć"
       ]
     }
   ],
