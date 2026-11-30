@@ -85,21 +85,32 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 276,
-    "versionName": "0.3.276",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.276/apex-0.3.276.apk",
-    "bytes": 46543309,
-    "sha256": "c052db26170e8b3027dbfbeb0dc7d93cce8b90eb27e6308156759e13c4f3c028",
+    "versionCode": 289,
+    "versionName": "0.3.289",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.289/apex-0.3.289.apk",
+    "bytes": 46608845,
+    "sha256": "5c031ee0de4a775ea40d06f8e77415a52002f7e8273f00cec69e35110f9b9b67",
     "zmiany": [
-      "Mapy: jeden prosty ekran. Widzisz, jaką mapę masz, czy jest nowsza, i jeden przycisk „Pobierz i włącz”",
-      "Nowa mapa włącza się sama po pobraniu. Wcześniej pobrana mapa nie włączała się wcale",
-      "Podczas pobierania mapy widać pasek i każdy etap, a przy błędzie konkretny powód",
-      "Mapy nie pobierają się już same w tle, tylko gdy naciśniesz przycisk",
-      "„Trasa z telefonu” pojawia się jako mała karta na mapie i tylko dla trasy naprawdę wysłanej z telefonu",
-      "W „O programie” widać, która mapa jest używana"
+      "Koniec zawieszania ekranu po wybraniu celu bez GPS",
+      "Nowa mapa przełącza się płynniej, bez zacinania ekranu",
+      "Szybsze szukanie adresów: najpierw dokładne wyniki, literówki dopiero gdy nic nie pasuje",
+      "Aplikacja zapisuje błędy i zawieszenia, żeby można je było znaleźć (Pomoc → Wyślij dziennik)",
+      "Poprawki: ustawienie Korki, kopia ustawień w trybie Oba, radar w tle, adres domowy, pojazd w grupie",
+      "Mapa z domu nie pobiera się drugi raz, gdy jest już zainstalowana"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.289",
+      "zmiany": [
+        "Koniec zawieszania ekranu po wybraniu celu bez GPS",
+        "Nowa mapa przełącza się płynniej, bez zacinania ekranu",
+        "Szybsze szukanie adresów: najpierw dokładne wyniki, literówki dopiero gdy nic nie pasuje",
+        "Aplikacja zapisuje błędy i zawieszenia, żeby można je było znaleźć (Pomoc → Wyślij dziennik)",
+        "Poprawki: ustawienie Korki, kopia ustawień w trybie Oba, radar w tle, adres domowy, pojazd w grupie",
+        "Mapa z domu nie pobiera się drugi raz, gdy jest już zainstalowana"
+      ]
+    },
     {
       "versionName": "0.3.276",
       "zmiany": [
@@ -306,19 +317,6 @@
         "Miejsca w jeździe: pytanie Stacja, Jedzenie, Parking nie znika",
         "Pętla w trybie Samochód: okno z pytaniem",
         "Pytanie o wysłanie dziennika po awarii"
-      ]
-    },
-    {
-      "versionName": "0.3.109",
-      "zmiany": [
-        "Pasek posuwu trasy: przycisk Przebieg trasy, suwak do celu z podglądem na mapie, km, czasem i ETA oraz listą Po drodze",
-        "Zmień trasę: warianty pojawiają się kolejno, wszystkie widać na mapie w kolorach kart z dymkami różnicy czasu, Szybko zawsze na liście, przełącznik Mapa i Lista",
-        "Omiń drogi płatne i Omiń autostrady jednym dotknięciem",
-        "Ekran Dokąd: widoczne pole Skąd oraz punkty po drodze (dodaj, usuń)",
-        "Liczenie online: w źródle trasy widać powód, gdy dodatek zawiódł, a warianty liczą się online z zapasem offline",
-        "Pogoda na trasie jako karty z ikonami, kilometrem, godziną, deszczem i wiatrem",
-        "Chowanie przycisków w jeździe po 5 lub 10 s (Ekran, dźwięk, zasilanie)",
-        "Dziennik: pomiar płynności i ostatnie zdarzenia dołączane do Zgłoś uwagę"
       ]
     }
   ],
