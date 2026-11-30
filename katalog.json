@@ -12,20 +12,20 @@
     {
       "id": "polska",
       "nazwa": "Polska",
-      "data": "2026-11-29",
-      "bytes": 3342830485,
-      "sha256": "aece4e32680eb82582b76646743e50e32ae80fa87c8bef0ee3f6f51d7371594d",
-      "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-29-2/apex-polska-2026-11-29.zip",
+      "data": "2026-11-30",
+      "bytes": 3637558141,
+      "sha256": "4f421ada57a196e12aeecb99b17f5c6b9241bda1ac0d2430c4c4fdc0571776a1",
+      "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-30/apex-polska-2026-11-30.zip",
       "czesci": [
         {
-          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-29-2/apex-polska-2026-11-29.zip.001",
+          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-30/apex-polska-2026-11-30.zip.001",
           "bytes": 1992294400,
-          "sha256": "c3781a03ebdf9580d975ac37f9f6b706d2bb22f2cc7bbe0702a55d6d129bb653"
+          "sha256": "bc90c78da37e41cd0a30e014b4bcfd364a7989709f7da059ced95c018ed275fb"
         },
         {
-          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-29-2/apex-polska-2026-11-29.zip.002",
-          "bytes": 1350536085,
-          "sha256": "ca13c3c6671e83d2237492ba4e742b2d6fb6ad1748b66f38bf4782e454539fa6"
+          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-30/apex-polska-2026-11-30.zip.002",
+          "bytes": 1645263741,
+          "sha256": "b713a66e648218b11d72608772e135b37e64718b20b4f6e1ad1382d6fe28cafa"
         }
       ],
       "profil": {
@@ -78,7 +78,8 @@
           "ciekawe_atrakcje",
           "ciekawe_krzyze",
           "tlo_europa"
-        ]
+        ],
+        "drzewa_las_mb": 280
       }
     }
   ],
