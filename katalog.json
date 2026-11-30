@@ -85,21 +85,34 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 293,
-    "versionName": "0.3.293",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.293/apex-0.3.293.apk",
-    "bytes": 42121965,
-    "sha256": "98ba788230fbc2313deb05a62281ec43d838879b87538bf79cd6124ad1c2e6c8",
+    "versionCode": 297,
+    "versionName": "0.3.297",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.297/apex-0.3.297.apk",
+    "bytes": 42138389,
+    "sha256": "c9a2c555cba658bc0f9211461e342152c075a8f79973cbad0e4ad1f9ea32c84a",
     "zmiany": [
-      "Szybsze szukanie adresów i miejsc: rdzeń aplikacji działa teraz z pełną optymalizacją",
-      "Szybszy powrót na trasę po zjechaniu z niej",
-      "Pasek trasy nie liczy już adresów, które nie są pokazywane",
-      "Objazd i inna trasa nie zacinają ekranu",
-      "Aplikacja sprząta niedokończone pobieranie map i oszczędza baterię (jasność ekranu)",
-      "Mniej zawieszeń i szybsze czytanie mapy"
+      "Pobieranie map jest odporniejsze: ponawia z coraz dłuższą przerwą, wznawia rozpakowanie po zerwaniu sieci i nie zaczyna sumy od nowa",
+      "Ręczna aktualizacja mapy nie ma już limitu 10 minut (Android 14+)",
+      "Ekipa działa dalej po zamknięciu aplikacji przez system",
+      "Aplikacja pamięta objazdy i blokady po restarcie",
+      "Prędkość z GPS nie skacze przy słabym sygnale",
+      "Szybsze otwieranie kart tras, szybsze Ciekawe i Punkty trasy",
+      "Klucz dodatku zapisany bezpieczniej, zaproszenia do Ekipy z obcego serwera pokazują ostrzeżenie"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.297",
+      "zmiany": [
+        "Pobieranie map jest odporniejsze: ponawia z coraz dłuższą przerwą, wznawia rozpakowanie po zerwaniu sieci i nie zaczyna sumy od nowa",
+        "Ręczna aktualizacja mapy nie ma już limitu 10 minut (Android 14+)",
+        "Ekipa działa dalej po zamknięciu aplikacji przez system",
+        "Aplikacja pamięta objazdy i blokady po restarcie",
+        "Prędkość z GPS nie skacze przy słabym sygnale",
+        "Szybsze otwieranie kart tras, szybsze Ciekawe i Punkty trasy",
+        "Klucz dodatku zapisany bezpieczniej, zaproszenia do Ekipy z obcego serwera pokazują ostrzeżenie"
+      ]
+    },
     {
       "versionName": "0.3.293",
       "zmiany": [
@@ -304,17 +317,6 @@
         "Ostrzeżenia migają płynnie",
         "Przy mecie nazwa celu zamiast ulicy pod kołami",
         "Numery dróg w kolorach wg rodzaju (po przebudowie map)"
-      ]
-    },
-    {
-      "versionName": "0.3.133",
-      "zmiany": [
-        "Prędkość i prowadzenie bez opóźnienia: GPS na osobnym wątku, prędkość od razu na ekranie",
-        "Mapa jedzie płynnie między odczytami GPS i nie staje, gdy rdzeń liczy",
-        "Pasek trasy i szukanie stacji nie blokują prowadzenia",
-        "Przyciski plus/minus/◎ w poziomie pod kartą manewru, nie zasłaniają znaku limitu",
-        "Kierunek mapy na postoju bez obracania",
-        "Dziennik jazdy: pomiar opóźnień"
       ]
     }
   ],
