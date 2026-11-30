@@ -85,19 +85,28 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 309,
-    "versionName": "0.3.309",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.309/apex-0.3.309.apk",
-    "bytes": 42159946,
-    "sha256": "9b765d32f8461c9600f8f792c904750c7c6bfb9b793af101d8f8da1d2fd8f4f9",
+    "versionCode": 317,
+    "versionName": "0.3.317",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.317/apex-0.3.317.apk",
+    "bytes": 42159942,
+    "sha256": "8e0d145e19fc0aec4075c07961722bde7d38c41dbc9786e102d52dcee941ece1",
     "zmiany": [
-      "Przy ustawieniu „Oba” pojazd (motocykl/samochód) wybierasz od razu w podglądzie trasy",
-      "Trasa startuje w stronę, w którą jedziesz, zamiast zawracać do skrzyżowania za plecami",
-      "Opóźnienie z korków liczone gęsto wzdłuż Twojej trasy, nie na skrót TomToma",
-      "Naprawiony błąd, przez który niektóre cele (np. w Katowicach czy Łodzi) uchodziły za nieosiągalne po zakazach skrętu"
+      "Trasa „Lekko kręto” zniknęła. Zostają trzy style: Szybko, Kręto i Bardzo kręto.",
+      "„Szybko” rzadziej wybiera krótszą, ale wolniejszą drogę. Na dłuższych trasach (np. do Wrocławia) potrafi być o kilkanaście minut szybsze.",
+      "Jeśli odrzucisz proponowany objazd przez korek, aplikacja zapyta o niego jeszcze raz po kilku minutach.",
+      "W „Miejscach” jest wiersz „Ciekawe miejsca” (zabytki, widoki, atrakcje) i działają kafelki, w tym kemping."
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.317",
+      "zmiany": [
+        "Trasa „Lekko kręto” zniknęła. Zostają trzy style: Szybko, Kręto i Bardzo kręto.",
+        "„Szybko” rzadziej wybiera krótszą, ale wolniejszą drogę. Na dłuższych trasach (np. do Wrocławia) potrafi być o kilkanaście minut szybsze.",
+        "Jeśli odrzucisz proponowany objazd przez korek, aplikacja zapyta o niego jeszcze raz po kilku minutach.",
+        "W „Miejscach” jest wiersz „Ciekawe miejsca” (zabytki, widoki, atrakcje) i działają kafelki, w tym kemping."
+      ]
+    },
     {
       "versionName": "0.3.309",
       "zmiany": [
@@ -307,12 +316,6 @@
         "Przyciski zoomu nad paskiem „Dokąd jedziemy?”",
         "Połączenia: Zapisz tylko po „Wpisz ręcznie”",
         "Audyt wysyła wszystkie arkusze, bez zasłaniających kart"
-      ]
-    },
-    {
-      "versionName": "0.3.157",
-      "zmiany": [
-        "Czytelny pasek stanu w prawym górnym rogu (GPS, motocykl, telefon, bateria) na jasnej mapie"
       ]
     }
   ],
