@@ -1,326 +1,318 @@
 {
-  "wersja": 1,
-  "mapy": [
+ "wersja": 1,
+ "mapy": [
+  {
+   "id": "polska",
+   "nazwa": "Polska",
+   "data": "2026-12-01",
+   "bytes": 3640395585,
+   "sha256": "8100d12aa6a53cc10c78425ca38a9561eaae9accefef534f492955e9f9a632a6",
+   "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-12-01/apex-polska-2026-12-01.zip",
+   "czesci": [
     {
-      "id": "slask",
-      "nazwa": "Śląsk",
-      "data": "2026-11-28",
-      "bytes": 309593660,
-      "sha256": "9c972c03fe491fc6a3543ff69f06fc4c4934521549809f66733ef4b4045fd89b",
-      "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-slask-2026-11-28-2/apex-slask-2026-11-28.zip"
+     "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-12-01/apex-polska-2026-12-01.zip.001",
+     "bytes": 1992294400,
+     "sha256": "8eeda424a0abcd3bfd6e194b7be33a1574297e6f2d6100f5a09dc31ab9be03db"
     },
     {
-      "id": "polska",
-      "nazwa": "Polska",
-      "data": "2026-12-01",
-      "bytes": 3640395585,
-      "sha256": "8100d12aa6a53cc10c78425ca38a9561eaae9accefef534f492955e9f9a632a6",
-      "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-12-01/apex-polska-2026-12-01.zip",
-      "czesci": [
-        {
-          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-12-01/apex-polska-2026-12-01.zip.001",
-          "bytes": 1992294400,
-          "sha256": "8eeda424a0abcd3bfd6e194b7be33a1574297e6f2d6100f5a09dc31ab9be03db"
-        },
-        {
-          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-12-01/apex-polska-2026-12-01.zip.002",
-          "bytes": 1648101185,
-          "sha256": "a66345bc52906b15d24d98b2dfaa3235eac85b263c60831c771edc0472be0ca3"
-        }
-      ],
-      "profil": {
-        "wersja": 1,
-        "budynki": "uproszczone",
-        "budynki_min_m2": 40,
-        "budynki_od_zoomu": 15,
-        "poi": [
-          "jedzenie",
-          "noclegi",
-          "widoki",
-          "ladowarki",
-          "moto",
-          "parkingi",
-          "swiatla"
-        ],
-        "paliwo_marka": true,
-        "parkingi_platne": true,
-        "znaki_v2": true,
-        "ciekawe": [
-          "zamki",
-          "muzea",
-          "widoki",
-          "przyroda",
-          "zabytki",
-          "przelecze"
-        ],
-        "poi_limit": {
-          "mb": 24,
-          "wpisow": 300000
-        },
-        "dodatki": [
-          "drzewa",
-          "szpalery",
-          "szczyty",
-          "zrodla",
-          "znaki_stop",
-          "przejazdy_kolejowe",
-          "szlabany",
-          "tunele",
-          "brody",
-          "promy",
-          "limity",
-          "pasy",
-          "gruntowe",
-          "poi_bary",
-          "poi_postoj",
-          "poi_uslugi",
-          "poi_kemping",
-          "ciekawe_atrakcje",
-          "ciekawe_krzyze",
-          "tlo_europa"
-        ],
-        "drzewa_las_mb": 280
-      }
+     "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-12-01/apex-polska-2026-12-01.zip.002",
+     "bytes": 1648101185,
+     "sha256": "a66345bc52906b15d24d98b2dfaa3235eac85b263c60831c771edc0472be0ca3"
     }
-  ],
-  "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
-  "aplikacja": {
-    "versionCode": 361,
-    "versionName": "0.3.361",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.361/apex-0.3.361.apk",
-    "bytes": 24151340,
-    "sha256": "c416d0867593f055a590cb1a1be8ca1ec3ac8b925467e9f656c46fc71cb4758a",
-    "zmiany": [
-      "Nowy ekran Ciekawe miejsca: wybrane, wyjątkowe miejsca z opisem i miniaturą, numery na mapie, legenda i karta po dotknięciu. Układ ekranów dopasowany do każdego rozmiaru i obrotu."
-    ]
-  },
-  "historia": [
-    {
-      "versionName": "0.3.361",
-      "zmiany": [
-        "Nowy ekran Ciekawe miejsca: wybrane, wyjątkowe miejsca z opisem i miniaturą, numery na mapie, legenda i karta po dotknięciu. Układ ekranów dopasowany do każdego rozmiaru i obrotu."
-      ]
+   ],
+   "profil": {
+    "wersja": 1,
+    "budynki": "uproszczone",
+    "budynki_min_m2": 40,
+    "budynki_od_zoomu": 15,
+    "poi": [
+     "jedzenie",
+     "noclegi",
+     "widoki",
+     "ladowarki",
+     "moto",
+     "parkingi",
+     "swiatla"
+    ],
+    "paliwo_marka": true,
+    "parkingi_platne": true,
+    "znaki_v2": true,
+    "ciekawe": [
+     "zamki",
+     "muzea",
+     "widoki",
+     "przyroda",
+     "zabytki",
+     "przelecze"
+    ],
+    "poi_limit": {
+     "mb": 24,
+     "wpisow": 300000
     },
-    {
-      "versionName": "0.3.359",
-      "zmiany": [
-        "Ekran startowy w poziomie mieści się w całości bez przewijania, także z przyciskiem „Wróć do jazdy”",
-        "Menu ma równe kafelki: 2 kolumny w pionie, 4 w poziomie, bez samotnych kafelków",
-        "Przyciski zoomu dopasowują się do szerokości ekranu, a prawe przyciski nie dotykają krawędzi",
-        "Logo mapy nie chowa się pod dolnymi paskami",
-        "Test układu sprawdza teraz 6 rozmiarów ekranu, żeby nic nie wychodziło poza ekran ani się nie nakładało"
-      ]
-    },
-    {
-      "versionName": "0.3.351",
-      "zmiany": [
-        "Ekran jazdy dopasowuje się do rozmiaru ekranu i obrotu; paski i przyciski już się nie nakładają (np. pasek „Dokąd jedziemy?” nie wchodzi na Menu)",
-        "Nowy ekran „Styl aplikacji”: Sport, Touring albo Minimalist, oraz tryb nocny Noc+ o większym kontraście",
-        "Noc włącza się według słońca i światła, a nie tylko pory dnia",
-        "Przy słabym GPS aplikacja rzadziej myli się, że zjechałeś z trasy",
-        "Liczenie trasy można przerwać, a nowe zapytanie nie czeka na stare",
-        "Czas przyjazdu uwzględnia skręty, ronda i światła; przy krętych trasach pokazuje zakres",
-        "Opcja omijania promów działa też bez internetu",
-        "Mapa pokazuje kolorem, jak kręte są drogi (można wyłączyć), a w „Przejechane drogi” jest nowy ekran „Moje drogi i oceny”"
-      ]
-    },
-    {
-      "versionName": "0.3.344",
-      "zmiany": [
-        "Nowy wygląd Touring: pomarańczowe kolory zamiast niebieskich, ciepłe tło, jedna paleta i skala czcionek",
-        "Nowy ekran startowy z logo, kafelkami Dom, Ostatnie, Ulubione i układem dopasowanym do telefonu i tabletu",
-        "Nowa ikona aplikacji",
-        "Trasa leży pod etykietami mapy, kolory wariantów są czytelniejsze, a objazd jest fioletowy",
-        "Czytelniejsze drogi na mapie (autostrady, krajowe, łącznice), lepsza widoczność w słońcu i nocą",
-        "Na mapie od większego przybliżenia znaczki parkingów, jedzenia, toalet i widoków",
-        "Przy wariancie trasy widać krętość (°/km) i opis „Prosto / Łagodnie / Kręto / Bardzo kręto” oraz ile jest kilometrów szybkiej drogi i szutru",
-        "Prowadzenie i głos działają dalej, gdy ekran jest w tle"
-      ]
-    },
-    {
-      "versionName": "0.3.327",
-      "zmiany": [
-        "Dotknięcie powiadomienia „Apex · nawigacja\" wraca do aplikacji",
-        "Gdy nowa mapa nie działa albo aplikacja zamyka się po jej zmianie, wraca poprzednia mapa",
-        "Przejazd zapisuje się na bieżąco: po zabiciu aplikacji lub restarcie tabletu trafia do „Przejechane\"",
-        "Objazd przy korku: motocykl od 10 minut, auto od 3 minut, do wyboru Pytaj / Automatycznie / Nie proponuj",
-        "Zapisane trasy mają przycisk „Jedź\"",
-        "Ostrzeżenia pogodowe IMGW pobierają granice powiatów same",
-        "Przy przegrzaniu tabletu znikają budynki 3D i drzewa, jest komunikat „Tablet gorący\"",
-        "Większe przyciski i odstępy, dłuższe i wyraźniejsze karty „Jedź / Nie\", pasek odliczania na karcie „Szybsza trasa\""
-      ]
-    },
-    {
-      "versionName": "0.3.317",
-      "zmiany": [
-        "Trasa „Lekko kręto” zniknęła. Zostają trzy style: Szybko, Kręto i Bardzo kręto.",
-        "„Szybko” rzadziej wybiera krótszą, ale wolniejszą drogę. Na dłuższych trasach (np. do Wrocławia) potrafi być o kilkanaście minut szybsze.",
-        "Jeśli odrzucisz proponowany objazd przez korek, aplikacja zapyta o niego jeszcze raz po kilku minutach.",
-        "W „Miejscach” jest wiersz „Ciekawe miejsca” (zabytki, widoki, atrakcje) i działają kafelki, w tym kemping."
-      ]
-    },
-    {
-      "versionName": "0.3.309",
-      "zmiany": [
-        "Przy ustawieniu „Oba” pojazd (motocykl/samochód) wybierasz od razu w podglądzie trasy",
-        "Trasa startuje w stronę, w którą jedziesz, zamiast zawracać do skrzyżowania za plecami",
-        "Opóźnienie z korków liczone gęsto wzdłuż Twojej trasy, nie na skrót TomToma",
-        "Naprawiony błąd, przez który niektóre cele (np. w Katowicach czy Łodzi) uchodziły za nieosiągalne po zakazach skrętu"
-      ]
-    },
-    {
-      "versionName": "0.3.302",
-      "zmiany": [
-        "Objazdy przy korkach działają też daleko od miejsca startu i na krótkich odcinkach dróg",
-        "Powrót na trasę po zjechaniu jest szybszy, gdy masz zakaz szutrów, a stara trasa ich nie zawiera",
-        "Gdy telefon nie policzy trasy po zjechaniu, bierze wynik z serwera",
-        "Aplikacja nie zamyka się już przy błędzie w rdzeniu tras"
-      ]
-    },
-    {
-      "versionName": "0.3.300",
-      "zmiany": [
-        "Start trasy w 3 dotknięcia: po wyborze celu od razu widać trasę w zapamiętanym stylu",
-        "Na mapie pasek „Brak GPS”, gdy nie ma sygnału",
-        "Alarm upadku jest teraz ponad wiadomościami i połączeniami",
-        "Większe przyciski (min. 64 dp), przyciski zoomu i radaru chowają się same po 5 s",
-        "Efekt wciśnięcia i krótka wibracja na przyciskach",
-        "Jaśniejsza trasa i drogi nocą, drogi kolorowane wg krętości",
-        "Mapa w pełnym słońcu bardziej czytelna, wysoki kontrast także w ustawieniach i szukaniu",
-        "Prostsze ustawienia: narzędzia dla twórcy ukryte (7 dotknięć numeru wersji), „Omijaj” jako przełączniki"
-      ]
-    },
-    {
-      "versionName": "0.3.297",
-      "zmiany": [
-        "Pobieranie map jest odporniejsze: ponawia z coraz dłuższą przerwą, wznawia rozpakowanie po zerwaniu sieci i nie zaczyna sumy od nowa",
-        "Ręczna aktualizacja mapy nie ma już limitu 10 minut (Android 14+)",
-        "Ekipa działa dalej po zamknięciu aplikacji przez system",
-        "Aplikacja pamięta objazdy i blokady po restarcie",
-        "Prędkość z GPS nie skacze przy słabym sygnale",
-        "Szybsze otwieranie kart tras, szybsze Ciekawe i Punkty trasy",
-        "Klucz dodatku zapisany bezpieczniej, zaproszenia do Ekipy z obcego serwera pokazują ostrzeżenie"
-      ]
-    },
-    {
-      "versionName": "0.3.293",
-      "zmiany": [
-        "Szybsze szukanie adresów i miejsc: rdzeń aplikacji działa teraz z pełną optymalizacją",
-        "Szybszy powrót na trasę po zjechaniu z niej",
-        "Pasek trasy nie liczy już adresów, które nie są pokazywane",
-        "Objazd i inna trasa nie zacinają ekranu",
-        "Aplikacja sprząta niedokończone pobieranie map i oszczędza baterię (jasność ekranu)",
-        "Mniej zawieszeń i szybsze czytanie mapy"
-      ]
-    },
-    {
-      "versionName": "0.3.289",
-      "zmiany": [
-        "Koniec zawieszania ekranu po wybraniu celu bez GPS",
-        "Nowa mapa przełącza się płynniej, bez zacinania ekranu",
-        "Szybsze szukanie adresów: najpierw dokładne wyniki, literówki dopiero gdy nic nie pasuje",
-        "Aplikacja zapisuje błędy i zawieszenia, żeby można je było znaleźć (Pomoc → Wyślij dziennik)",
-        "Poprawki: ustawienie Korki, kopia ustawień w trybie Oba, radar w tle, adres domowy, pojazd w grupie",
-        "Mapa z domu nie pobiera się drugi raz, gdy jest już zainstalowana"
-      ]
-    },
-    {
-      "versionName": "0.3.276",
-      "zmiany": [
-        "Mapy: jeden prosty ekran. Widzisz, jaką mapę masz, czy jest nowsza, i jeden przycisk „Pobierz i włącz”",
-        "Nowa mapa włącza się sama po pobraniu. Wcześniej pobrana mapa nie włączała się wcale",
-        "Podczas pobierania mapy widać pasek i każdy etap, a przy błędzie konkretny powód",
-        "Mapy nie pobierają się już same w tle, tylko gdy naciśniesz przycisk",
-        "„Trasa z telefonu” pojawia się jako mała karta na mapie i tylko dla trasy naprawdę wysłanej z telefonu",
-        "W „O programie” widać, która mapa jest używana"
-      ]
-    },
-    {
-      "versionName": "0.3.266",
-      "zmiany": [
-        "Pogoda na trasie pobiera się od razu po wyznaczeniu trasy, także bez GPS, i nie wisi już na „Pobieram prognozę…”",
-        "W menu jazdy nie znikają kafelki Dom, Pogoda, Ustawienia i Zgłoś uwagę",
-        "Przy prędkości na czerwono nowy wybór „Własny”: zapas od 0 do 30 km/h dużymi przyciskami plus i minus",
-        "Klawiaturę i prędkość na czerwono da się znaleźć w szukaniu ustawień",
-        "Szybsze szukanie miejsc",
-        "Kafelek „Ciekawe” jest zawsze widoczny; gdy mapa nie ma bazy ciekawych miejsc, mówi, że potrzebna jest nowa mapa"
-      ]
-    },
-    {
-      "versionName": "0.3.258",
-      "zmiany": [
-        "Korki widać już na podglądzie trasy, przed ruszeniem",
-        "Szybsze przeliczanie trasy po zjechaniu z niej: wynik pokazuje się od razu, a strzałka stoi tam, gdzie naprawdę jesteś",
-        "Szukanie miejsc rozumie odmianę i krótkie słowa, np. „apteka w Katowicach”, „starostwo w Będzinie”, i znajduje je mimo literówki",
-        "Do wyboru klawiatura Apex albo systemowa; polskie litery pod przytrzymaniem litery, z podpowiedzią na klawiszu",
-        "Pole prędkości robi się czerwone dopiero 5 km/h ponad limitem; wartość można zmienić w ustawieniach",
-        "Skręty tylko tam, gdzie naprawdę jest skrzyżowanie, bez fałszywych i powtórzonych na łukach (dotyczy tras liczonych w telefonie)",
-        "Zapowiedź skrętu zależy od prędkości: przy szybszej jeździe pada wcześniej",
-        "Przyciski mapy nie zasłaniają znaku ograniczenia i kropli radaru"
-      ]
-    },
-    {
-      "versionName": "0.3.248",
-      "zmiany": [
-        "Przed liczeniem trasy wybierasz styl jazdy i co omijać",
-        "Objazd i inna trasa: obie trasy widać na mapie, wybierasz sam, jest Cofnij",
-        "Mapę można oddalić dużo bardziej i nie wraca sama, nowy przycisk Cała trasa",
-        "Radar opadów z nowego źródła, z prognozą",
-        "Stacje wzdłuż trasy, apteki i szukanie adresu działają szybciej",
-        "Osobny ekran Ulubione z przyciskiem Dodaj ulubione",
-        "Podgląd trasy z nazwami miejscowości",
-        "Korki: częstość sprawdzania dobiera się sama"
-      ]
-    },
-    {
-      "versionName": "0.3.244",
-      "zmiany": [
-        "Apteki, szpitale, toalety, woda pitna, bankomaty i kempingi znowu pokazują się w Miejscach (są w nowej mapie Polski).",
-        "Okienko „Trasa z telefonu” nie wyskakuje już dla tras, które policzył sam tablet."
-      ]
-    },
-    {
-      "versionName": "0.3.242",
-      "zmiany": [
-        "Nowa ikona motocykla zamiast roweru.",
-        "Znikła czerwona pinezka w rogu ekranu jazdy (pokazuje się dopiero, gdy przesuwasz podgląd trasy).",
-        "Kod dostępu dla kolegi: jasny komunikat, gdy kod daje same trasy online, a mapy pobiera się zwykłym sposobem."
-      ]
-    },
-    {
-      "versionName": "0.3.238",
-      "zmiany": [
-        "Nowy ekran jazdy: na mapie tylko Głos, Postój i Menu, każdy z podpisem",
-        "Menu z nagłówkami: Zatrzymaj się, Trasa, Ekran i reszta, takie samo w jeździe i na postoju",
-        "Spójne, kolorowe ikony w całej aplikacji",
-        "Trasy najpierw liczy serwer, dopiero potem telefon: Inna trasa, objazdy, pętle, warianty i do 8 punktów po drodze",
-        "Kod dostępu dla kolegi: jeden kod daje trasy online i pobieranie map",
-        "Karta Warunki drogowe: korki i zamknięcia przed tobą na trasie",
-        "Wskazówki nie stają przy liczeniu innej trasy ani przy słabym zasięgu",
-        "Zanik zasilania w jeździe nie wyłącza nawigacji"
-      ]
-    },
-    {
-      "versionName": "0.3.203",
-      "zmiany": [
-        "Kropka pozycji nie przesuwa się razem z mapą, gdy ją przeglądasz",
-        "Radar ma ciemne tło przy oddaleniu i sam się wyłącza, gdy ruszysz w trasę",
-        "Ustawienia uporządkowane w osiem działów, na górze wyszukiwarka i szybkie przełączniki",
-        "Punkty trasy: wszystkie rodzaje miejsc, także Ciekawe, oraz wyszukiwanie",
-        "Pasek z miejscami po lewej: wybierasz, co pokazywać (stacje, jedzenie znanych sieci, parkingi, fotoradary), a bliskie punkty łączą się w jedną ikonę z liczbą",
-        "Cel bez numeru domu: możesz wybrać skrzyżowanie wybranej ulicy z inną",
-        "Nowe menu w jeździe: duże Stacja, Parking i Jedzenie, a Zakończ trasę osobno, z potwierdzeniem",
-        "Nowy wygląd pogody z ikonami, mrozem i wiatrem"
-      ]
-    }
-  ],
-  "zaproszenia": "https://kronika.tail45d841.ts.net",
-  "powiaty": {
-    "url": "https://raw.githubusercontent.com/pbnz7nrwm4-hub/apex-pobieranie/main/powiaty.json",
-    "bytes": 307199,
-    "sha256": "7572267a543c46c845f4de9654b1cd6e91d4e3cc8507abc512d076a89023d728",
-    "data": "2026-11-29",
-    "liczba": 380,
-    "opis": "Granice powiatów Polski (OSM, admin_level=6, ODbL), uproszczone do ok. 300 KB; pola teryt (4 cyfry, kod powiatu jak w IMGW) i nazwa"
+    "dodatki": [
+     "drzewa",
+     "szpalery",
+     "szczyty",
+     "zrodla",
+     "znaki_stop",
+     "przejazdy_kolejowe",
+     "szlabany",
+     "tunele",
+     "brody",
+     "promy",
+     "limity",
+     "pasy",
+     "gruntowe",
+     "poi_bary",
+     "poi_postoj",
+     "poi_uslugi",
+     "poi_kemping",
+     "ciekawe_atrakcje",
+     "ciekawe_krzyze",
+     "tlo_europa"
+    ],
+    "drzewa_las_mb": 280
+   }
   }
+ ],
+ "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
+ "aplikacja": {
+  "versionCode": 361,
+  "versionName": "0.3.361",
+  "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.361/apex-0.3.361.apk",
+  "bytes": 24151340,
+  "sha256": "c416d0867593f055a590cb1a1be8ca1ec3ac8b925467e9f656c46fc71cb4758a",
+  "zmiany": [
+   "Nowy ekran Ciekawe miejsca: wybrane, wyjątkowe miejsca z opisem i miniaturą, numery na mapie, legenda i karta po dotknięciu. Układ ekranów dopasowany do każdego rozmiaru i obrotu."
+  ]
+ },
+ "historia": [
+  {
+   "versionName": "0.3.361",
+   "zmiany": [
+    "Nowy ekran Ciekawe miejsca: wybrane, wyjątkowe miejsca z opisem i miniaturą, numery na mapie, legenda i karta po dotknięciu. Układ ekranów dopasowany do każdego rozmiaru i obrotu."
+   ]
+  },
+  {
+   "versionName": "0.3.359",
+   "zmiany": [
+    "Ekran startowy w poziomie mieści się w całości bez przewijania, także z przyciskiem „Wróć do jazdy”",
+    "Menu ma równe kafelki: 2 kolumny w pionie, 4 w poziomie, bez samotnych kafelków",
+    "Przyciski zoomu dopasowują się do szerokości ekranu, a prawe przyciski nie dotykają krawędzi",
+    "Logo mapy nie chowa się pod dolnymi paskami",
+    "Test układu sprawdza teraz 6 rozmiarów ekranu, żeby nic nie wychodziło poza ekran ani się nie nakładało"
+   ]
+  },
+  {
+   "versionName": "0.3.351",
+   "zmiany": [
+    "Ekran jazdy dopasowuje się do rozmiaru ekranu i obrotu; paski i przyciski już się nie nakładają (np. pasek „Dokąd jedziemy?” nie wchodzi na Menu)",
+    "Nowy ekran „Styl aplikacji”: Sport, Touring albo Minimalist, oraz tryb nocny Noc+ o większym kontraście",
+    "Noc włącza się według słońca i światła, a nie tylko pory dnia",
+    "Przy słabym GPS aplikacja rzadziej myli się, że zjechałeś z trasy",
+    "Liczenie trasy można przerwać, a nowe zapytanie nie czeka na stare",
+    "Czas przyjazdu uwzględnia skręty, ronda i światła; przy krętych trasach pokazuje zakres",
+    "Opcja omijania promów działa też bez internetu",
+    "Mapa pokazuje kolorem, jak kręte są drogi (można wyłączyć), a w „Przejechane drogi” jest nowy ekran „Moje drogi i oceny”"
+   ]
+  },
+  {
+   "versionName": "0.3.344",
+   "zmiany": [
+    "Nowy wygląd Touring: pomarańczowe kolory zamiast niebieskich, ciepłe tło, jedna paleta i skala czcionek",
+    "Nowy ekran startowy z logo, kafelkami Dom, Ostatnie, Ulubione i układem dopasowanym do telefonu i tabletu",
+    "Nowa ikona aplikacji",
+    "Trasa leży pod etykietami mapy, kolory wariantów są czytelniejsze, a objazd jest fioletowy",
+    "Czytelniejsze drogi na mapie (autostrady, krajowe, łącznice), lepsza widoczność w słońcu i nocą",
+    "Na mapie od większego przybliżenia znaczki parkingów, jedzenia, toalet i widoków",
+    "Przy wariancie trasy widać krętość (°/km) i opis „Prosto / Łagodnie / Kręto / Bardzo kręto” oraz ile jest kilometrów szybkiej drogi i szutru",
+    "Prowadzenie i głos działają dalej, gdy ekran jest w tle"
+   ]
+  },
+  {
+   "versionName": "0.3.327",
+   "zmiany": [
+    "Dotknięcie powiadomienia „Apex · nawigacja\" wraca do aplikacji",
+    "Gdy nowa mapa nie działa albo aplikacja zamyka się po jej zmianie, wraca poprzednia mapa",
+    "Przejazd zapisuje się na bieżąco: po zabiciu aplikacji lub restarcie tabletu trafia do „Przejechane\"",
+    "Objazd przy korku: motocykl od 10 minut, auto od 3 minut, do wyboru Pytaj / Automatycznie / Nie proponuj",
+    "Zapisane trasy mają przycisk „Jedź\"",
+    "Ostrzeżenia pogodowe IMGW pobierają granice powiatów same",
+    "Przy przegrzaniu tabletu znikają budynki 3D i drzewa, jest komunikat „Tablet gorący\"",
+    "Większe przyciski i odstępy, dłuższe i wyraźniejsze karty „Jedź / Nie\", pasek odliczania na karcie „Szybsza trasa\""
+   ]
+  },
+  {
+   "versionName": "0.3.317",
+   "zmiany": [
+    "Trasa „Lekko kręto” zniknęła. Zostają trzy style: Szybko, Kręto i Bardzo kręto.",
+    "„Szybko” rzadziej wybiera krótszą, ale wolniejszą drogę. Na dłuższych trasach (np. do Wrocławia) potrafi być o kilkanaście minut szybsze.",
+    "Jeśli odrzucisz proponowany objazd przez korek, aplikacja zapyta o niego jeszcze raz po kilku minutach.",
+    "W „Miejscach” jest wiersz „Ciekawe miejsca” (zabytki, widoki, atrakcje) i działają kafelki, w tym kemping."
+   ]
+  },
+  {
+   "versionName": "0.3.309",
+   "zmiany": [
+    "Przy ustawieniu „Oba” pojazd (motocykl/samochód) wybierasz od razu w podglądzie trasy",
+    "Trasa startuje w stronę, w którą jedziesz, zamiast zawracać do skrzyżowania za plecami",
+    "Opóźnienie z korków liczone gęsto wzdłuż Twojej trasy, nie na skrót TomToma",
+    "Naprawiony błąd, przez który niektóre cele (np. w Katowicach czy Łodzi) uchodziły za nieosiągalne po zakazach skrętu"
+   ]
+  },
+  {
+   "versionName": "0.3.302",
+   "zmiany": [
+    "Objazdy przy korkach działają też daleko od miejsca startu i na krótkich odcinkach dróg",
+    "Powrót na trasę po zjechaniu jest szybszy, gdy masz zakaz szutrów, a stara trasa ich nie zawiera",
+    "Gdy telefon nie policzy trasy po zjechaniu, bierze wynik z serwera",
+    "Aplikacja nie zamyka się już przy błędzie w rdzeniu tras"
+   ]
+  },
+  {
+   "versionName": "0.3.300",
+   "zmiany": [
+    "Start trasy w 3 dotknięcia: po wyborze celu od razu widać trasę w zapamiętanym stylu",
+    "Na mapie pasek „Brak GPS”, gdy nie ma sygnału",
+    "Alarm upadku jest teraz ponad wiadomościami i połączeniami",
+    "Większe przyciski (min. 64 dp), przyciski zoomu i radaru chowają się same po 5 s",
+    "Efekt wciśnięcia i krótka wibracja na przyciskach",
+    "Jaśniejsza trasa i drogi nocą, drogi kolorowane wg krętości",
+    "Mapa w pełnym słońcu bardziej czytelna, wysoki kontrast także w ustawieniach i szukaniu",
+    "Prostsze ustawienia: narzędzia dla twórcy ukryte (7 dotknięć numeru wersji), „Omijaj” jako przełączniki"
+   ]
+  },
+  {
+   "versionName": "0.3.297",
+   "zmiany": [
+    "Pobieranie map jest odporniejsze: ponawia z coraz dłuższą przerwą, wznawia rozpakowanie po zerwaniu sieci i nie zaczyna sumy od nowa",
+    "Ręczna aktualizacja mapy nie ma już limitu 10 minut (Android 14+)",
+    "Ekipa działa dalej po zamknięciu aplikacji przez system",
+    "Aplikacja pamięta objazdy i blokady po restarcie",
+    "Prędkość z GPS nie skacze przy słabym sygnale",
+    "Szybsze otwieranie kart tras, szybsze Ciekawe i Punkty trasy",
+    "Klucz dodatku zapisany bezpieczniej, zaproszenia do Ekipy z obcego serwera pokazują ostrzeżenie"
+   ]
+  },
+  {
+   "versionName": "0.3.293",
+   "zmiany": [
+    "Szybsze szukanie adresów i miejsc: rdzeń aplikacji działa teraz z pełną optymalizacją",
+    "Szybszy powrót na trasę po zjechaniu z niej",
+    "Pasek trasy nie liczy już adresów, które nie są pokazywane",
+    "Objazd i inna trasa nie zacinają ekranu",
+    "Aplikacja sprząta niedokończone pobieranie map i oszczędza baterię (jasność ekranu)",
+    "Mniej zawieszeń i szybsze czytanie mapy"
+   ]
+  },
+  {
+   "versionName": "0.3.289",
+   "zmiany": [
+    "Koniec zawieszania ekranu po wybraniu celu bez GPS",
+    "Nowa mapa przełącza się płynniej, bez zacinania ekranu",
+    "Szybsze szukanie adresów: najpierw dokładne wyniki, literówki dopiero gdy nic nie pasuje",
+    "Aplikacja zapisuje błędy i zawieszenia, żeby można je było znaleźć (Pomoc → Wyślij dziennik)",
+    "Poprawki: ustawienie Korki, kopia ustawień w trybie Oba, radar w tle, adres domowy, pojazd w grupie",
+    "Mapa z domu nie pobiera się drugi raz, gdy jest już zainstalowana"
+   ]
+  },
+  {
+   "versionName": "0.3.276",
+   "zmiany": [
+    "Mapy: jeden prosty ekran. Widzisz, jaką mapę masz, czy jest nowsza, i jeden przycisk „Pobierz i włącz”",
+    "Nowa mapa włącza się sama po pobraniu. Wcześniej pobrana mapa nie włączała się wcale",
+    "Podczas pobierania mapy widać pasek i każdy etap, a przy błędzie konkretny powód",
+    "Mapy nie pobierają się już same w tle, tylko gdy naciśniesz przycisk",
+    "„Trasa z telefonu” pojawia się jako mała karta na mapie i tylko dla trasy naprawdę wysłanej z telefonu",
+    "W „O programie” widać, która mapa jest używana"
+   ]
+  },
+  {
+   "versionName": "0.3.266",
+   "zmiany": [
+    "Pogoda na trasie pobiera się od razu po wyznaczeniu trasy, także bez GPS, i nie wisi już na „Pobieram prognozę…”",
+    "W menu jazdy nie znikają kafelki Dom, Pogoda, Ustawienia i Zgłoś uwagę",
+    "Przy prędkości na czerwono nowy wybór „Własny”: zapas od 0 do 30 km/h dużymi przyciskami plus i minus",
+    "Klawiaturę i prędkość na czerwono da się znaleźć w szukaniu ustawień",
+    "Szybsze szukanie miejsc",
+    "Kafelek „Ciekawe” jest zawsze widoczny; gdy mapa nie ma bazy ciekawych miejsc, mówi, że potrzebna jest nowa mapa"
+   ]
+  },
+  {
+   "versionName": "0.3.258",
+   "zmiany": [
+    "Korki widać już na podglądzie trasy, przed ruszeniem",
+    "Szybsze przeliczanie trasy po zjechaniu z niej: wynik pokazuje się od razu, a strzałka stoi tam, gdzie naprawdę jesteś",
+    "Szukanie miejsc rozumie odmianę i krótkie słowa, np. „apteka w Katowicach”, „starostwo w Będzinie”, i znajduje je mimo literówki",
+    "Do wyboru klawiatura Apex albo systemowa; polskie litery pod przytrzymaniem litery, z podpowiedzią na klawiszu",
+    "Pole prędkości robi się czerwone dopiero 5 km/h ponad limitem; wartość można zmienić w ustawieniach",
+    "Skręty tylko tam, gdzie naprawdę jest skrzyżowanie, bez fałszywych i powtórzonych na łukach (dotyczy tras liczonych w telefonie)",
+    "Zapowiedź skrętu zależy od prędkości: przy szybszej jeździe pada wcześniej",
+    "Przyciski mapy nie zasłaniają znaku ograniczenia i kropli radaru"
+   ]
+  },
+  {
+   "versionName": "0.3.248",
+   "zmiany": [
+    "Przed liczeniem trasy wybierasz styl jazdy i co omijać",
+    "Objazd i inna trasa: obie trasy widać na mapie, wybierasz sam, jest Cofnij",
+    "Mapę można oddalić dużo bardziej i nie wraca sama, nowy przycisk Cała trasa",
+    "Radar opadów z nowego źródła, z prognozą",
+    "Stacje wzdłuż trasy, apteki i szukanie adresu działają szybciej",
+    "Osobny ekran Ulubione z przyciskiem Dodaj ulubione",
+    "Podgląd trasy z nazwami miejscowości",
+    "Korki: częstość sprawdzania dobiera się sama"
+   ]
+  },
+  {
+   "versionName": "0.3.244",
+   "zmiany": [
+    "Apteki, szpitale, toalety, woda pitna, bankomaty i kempingi znowu pokazują się w Miejscach (są w nowej mapie Polski).",
+    "Okienko „Trasa z telefonu” nie wyskakuje już dla tras, które policzył sam tablet."
+   ]
+  },
+  {
+   "versionName": "0.3.242",
+   "zmiany": [
+    "Nowa ikona motocykla zamiast roweru.",
+    "Znikła czerwona pinezka w rogu ekranu jazdy (pokazuje się dopiero, gdy przesuwasz podgląd trasy).",
+    "Kod dostępu dla kolegi: jasny komunikat, gdy kod daje same trasy online, a mapy pobiera się zwykłym sposobem."
+   ]
+  },
+  {
+   "versionName": "0.3.238",
+   "zmiany": [
+    "Nowy ekran jazdy: na mapie tylko Głos, Postój i Menu, każdy z podpisem",
+    "Menu z nagłówkami: Zatrzymaj się, Trasa, Ekran i reszta, takie samo w jeździe i na postoju",
+    "Spójne, kolorowe ikony w całej aplikacji",
+    "Trasy najpierw liczy serwer, dopiero potem telefon: Inna trasa, objazdy, pętle, warianty i do 8 punktów po drodze",
+    "Kod dostępu dla kolegi: jeden kod daje trasy online i pobieranie map",
+    "Karta Warunki drogowe: korki i zamknięcia przed tobą na trasie",
+    "Wskazówki nie stają przy liczeniu innej trasy ani przy słabym zasięgu",
+    "Zanik zasilania w jeździe nie wyłącza nawigacji"
+   ]
+  },
+  {
+   "versionName": "0.3.203",
+   "zmiany": [
+    "Kropka pozycji nie przesuwa się razem z mapą, gdy ją przeglądasz",
+    "Radar ma ciemne tło przy oddaleniu i sam się wyłącza, gdy ruszysz w trasę",
+    "Ustawienia uporządkowane w osiem działów, na górze wyszukiwarka i szybkie przełączniki",
+    "Punkty trasy: wszystkie rodzaje miejsc, także Ciekawe, oraz wyszukiwanie",
+    "Pasek z miejscami po lewej: wybierasz, co pokazywać (stacje, jedzenie znanych sieci, parkingi, fotoradary), a bliskie punkty łączą się w jedną ikonę z liczbą",
+    "Cel bez numeru domu: możesz wybrać skrzyżowanie wybranej ulicy z inną",
+    "Nowe menu w jeździe: duże Stacja, Parking i Jedzenie, a Zakończ trasę osobno, z potwierdzeniem",
+    "Nowy wygląd pogody z ikonami, mrozem i wiatrem"
+   ]
+  }
+ ],
+ "zaproszenia": "https://kronika.tail45d841.ts.net",
+ "powiaty": {
+  "url": "https://raw.githubusercontent.com/pbnz7nrwm4-hub/apex-pobieranie/main/powiaty.json",
+  "bytes": 307199,
+  "sha256": "7572267a543c46c845f4de9654b1cd6e91d4e3cc8507abc512d076a89023d728",
+  "data": "2026-11-29",
+  "liczba": 380,
+  "opis": "Granice powiatów Polski (OSM, admin_level=6, ODbL), uproszczone do ok. 300 KB; pola teryt (4 cyfry, kod powiatu jak w IMGW) i nazwa"
+ }
 }
