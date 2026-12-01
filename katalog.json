@@ -85,19 +85,36 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 317,
-    "versionName": "0.3.317",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.317/apex-0.3.317.apk",
-    "bytes": 42159942,
-    "sha256": "8e0d145e19fc0aec4075c07961722bde7d38c41dbc9786e102d52dcee941ece1",
+    "versionCode": 327,
+    "versionName": "0.3.327",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.327/apex-0.3.327.apk",
+    "bytes": 23980652,
+    "sha256": "ece4d6eaf0057bb034f019addc3abaec5e6f452f48d7e6283af043fe157ed457",
     "zmiany": [
-      "Trasa „Lekko kręto” zniknęła. Zostają trzy style: Szybko, Kręto i Bardzo kręto.",
-      "„Szybko” rzadziej wybiera krótszą, ale wolniejszą drogę. Na dłuższych trasach (np. do Wrocławia) potrafi być o kilkanaście minut szybsze.",
-      "Jeśli odrzucisz proponowany objazd przez korek, aplikacja zapyta o niego jeszcze raz po kilku minutach.",
-      "W „Miejscach” jest wiersz „Ciekawe miejsca” (zabytki, widoki, atrakcje) i działają kafelki, w tym kemping."
+      "Dotknięcie powiadomienia „Apex · nawigacja\" wraca do aplikacji",
+      "Gdy nowa mapa nie działa albo aplikacja zamyka się po jej zmianie, wraca poprzednia mapa",
+      "Przejazd zapisuje się na bieżąco: po zabiciu aplikacji lub restarcie tabletu trafia do „Przejechane\"",
+      "Objazd przy korku: motocykl od 10 minut, auto od 3 minut, do wyboru Pytaj / Automatycznie / Nie proponuj",
+      "Zapisane trasy mają przycisk „Jedź\"",
+      "Ostrzeżenia pogodowe IMGW pobierają granice powiatów same",
+      "Przy przegrzaniu tabletu znikają budynki 3D i drzewa, jest komunikat „Tablet gorący\"",
+      "Większe przyciski i odstępy, dłuższe i wyraźniejsze karty „Jedź / Nie\", pasek odliczania na karcie „Szybsza trasa\""
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.327",
+      "zmiany": [
+        "Dotknięcie powiadomienia „Apex · nawigacja\" wraca do aplikacji",
+        "Gdy nowa mapa nie działa albo aplikacja zamyka się po jej zmianie, wraca poprzednia mapa",
+        "Przejazd zapisuje się na bieżąco: po zabiciu aplikacji lub restarcie tabletu trafia do „Przejechane\"",
+        "Objazd przy korku: motocykl od 10 minut, auto od 3 minut, do wyboru Pytaj / Automatycznie / Nie proponuj",
+        "Zapisane trasy mają przycisk „Jedź\"",
+        "Ostrzeżenia pogodowe IMGW pobierają granice powiatów same",
+        "Przy przegrzaniu tabletu znikają budynki 3D i drzewa, jest komunikat „Tablet gorący\"",
+        "Większe przyciski i odstępy, dłuższe i wyraźniejsze karty „Jedź / Nie\", pasek odliczania na karcie „Szybsza trasa\""
+      ]
+    },
     {
       "versionName": "0.3.317",
       "zmiany": [
@@ -305,17 +322,6 @@
         "Komunikaty błędów z dodatku z przyczyną; test połączenia pokazuje silnik tras i Stację",
         "Gdy trasa wraca offline, karta z przyczyną na 20 s",
         "Czekanie na silnik tras 25 s"
-      ]
-    },
-    {
-      "versionName": "0.3.161",
-      "zmiany": [
-        "Poprawki z audytu wyglądu: ciemna klawiatura w nocy, ikony w Funkcjach i Miejscach, pełne opisy",
-        "Mapy: bez zbędnego „Spróbuj ponownie”, mniejszy przycisk Usuń",
-        "O programie: numer wersji aplikacji",
-        "Przyciski zoomu nad paskiem „Dokąd jedziemy?”",
-        "Połączenia: Zapisz tylko po „Wpisz ręcznie”",
-        "Audyt wysyła wszystkie arkusze, bez zasłaniających kart"
       ]
     }
   ],
