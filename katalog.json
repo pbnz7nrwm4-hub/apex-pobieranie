@@ -85,20 +85,22 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 359,
-    "versionName": "0.3.359",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.359/apex-0.3.359.apk",
-    "bytes": 24134956,
-    "sha256": "3eb9bdd8d1b6f1a2fe1d2a86cde421011e08af0007c25cc1efc8e28e1a4785fe",
+    "versionCode": 361,
+    "versionName": "0.3.361",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.361/apex-0.3.361.apk",
+    "bytes": 24151340,
+    "sha256": "c416d0867593f055a590cb1a1be8ca1ec3ac8b925467e9f656c46fc71cb4758a",
     "zmiany": [
-      "Ekran startowy w poziomie mieści się w całości bez przewijania, także z przyciskiem „Wróć do jazdy”",
-      "Menu ma równe kafelki: 2 kolumny w pionie, 4 w poziomie, bez samotnych kafelków",
-      "Przyciski zoomu dopasowują się do szerokości ekranu, a prawe przyciski nie dotykają krawędzi",
-      "Logo mapy nie chowa się pod dolnymi paskami",
-      "Test układu sprawdza teraz 6 rozmiarów ekranu, żeby nic nie wychodziło poza ekran ani się nie nakładało"
+      "Nowy ekran Ciekawe miejsca: wybrane, wyjątkowe miejsca z opisem i miniaturą, numery na mapie, legenda i karta po dotknięciu. Układ ekranów dopasowany do każdego rozmiaru i obrotu."
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.361",
+      "zmiany": [
+        "Nowy ekran Ciekawe miejsca: wybrane, wyjątkowe miejsca z opisem i miniaturą, numery na mapie, legenda i karta po dotknięciu. Układ ekranów dopasowany do każdego rozmiaru i obrotu."
+      ]
+    },
     {
       "versionName": "0.3.359",
       "zmiany": [
@@ -309,19 +311,6 @@
         "Cel bez numeru domu: możesz wybrać skrzyżowanie wybranej ulicy z inną",
         "Nowe menu w jeździe: duże Stacja, Parking i Jedzenie, a Zakończ trasę osobno, z potwierdzeniem",
         "Nowy wygląd pogody z ikonami, mrozem i wiatrem"
-      ]
-    },
-    {
-      "versionName": "0.3.188",
-      "zmiany": [
-        "Naprawiony błąd: poprzednia wersja w ogóle się nie uruchamiała. Teraz aplikacja startuje normalnie.",
-        "Korki: aplikacja sprawdza korki i zamknięte drogi na trasie w dwóch serwisach naraz (TomTom i HERE) i łączy wyniki. HERE zacznie działać po wpisaniu klucza w Ustawienia → Połączenia.",
-        "Godzina przyjazdu uwzględnia korki. Gdy dojedziesz później niż planowano, godzina robi się pomarańczowa (o kilka minut) albo czerwona (o ponad 15 minut). Gdy wcześniej, jest zielona.",
-        "Gdy na trasie jest korek, aplikacja pyta, czy jechać inną drogą, i pokazuje, ile minut to zaoszczędzi. Obie usługi muszą się zgadzać, żeby nie namawiać na objaźd bez sensu.",
-        "W Stan → Usługi widzisz, ile zapytań o korki zużyto w tym miesiącu. Nowe ustawienie „Korki: jak często sprawdzać” (Oszczędnie, Normalnie, Często).",
-        "Ekran przestaje się ściemniać, gdy tablet nie ma zasilania, dopóki go używasz (10 minut od ostatniego dotknięcia).",
-        "Po lewej stronie mapy w czasie jazdy jest pionowy pasek: pokazuje stacje paliw, parkingi i fotoradary, które masz przed sobą, z odległością i czasem dojazdu.",
-        "Mapy w domu pobierają się z Twojej Stacji, a poza domem z internetu."
       ]
     }
   ],
