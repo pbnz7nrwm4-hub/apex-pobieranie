@@ -12,20 +12,20 @@
     {
       "id": "polska",
       "nazwa": "Polska",
-      "data": "2026-11-30",
-      "bytes": 3637558141,
-      "sha256": "4f421ada57a196e12aeecb99b17f5c6b9241bda1ac0d2430c4c4fdc0571776a1",
-      "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-30/apex-polska-2026-11-30.zip",
+      "data": "2026-12-01",
+      "bytes": 3640395585,
+      "sha256": "8100d12aa6a53cc10c78425ca38a9561eaae9accefef534f492955e9f9a632a6",
+      "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-12-01/apex-polska-2026-12-01.zip",
       "czesci": [
         {
-          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-30/apex-polska-2026-11-30.zip.001",
+          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-12-01/apex-polska-2026-12-01.zip.001",
           "bytes": 1992294400,
-          "sha256": "bc90c78da37e41cd0a30e014b4bcfd364a7989709f7da059ced95c018ed275fb"
+          "sha256": "8eeda424a0abcd3bfd6e194b7be33a1574297e6f2d6100f5a09dc31ab9be03db"
         },
         {
-          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-11-30/apex-polska-2026-11-30.zip.002",
-          "bytes": 1645263741,
-          "sha256": "b713a66e648218b11d72608772e135b37e64718b20b4f6e1ad1382d6fe28cafa"
+          "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/mapa-polska-2026-12-01/apex-polska-2026-12-01.zip.002",
+          "bytes": 1648101185,
+          "sha256": "a66345bc52906b15d24d98b2dfaa3235eac85b263c60831c771edc0472be0ca3"
         }
       ],
       "profil": {
