@@ -85,23 +85,36 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 327,
-    "versionName": "0.3.327",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.327/apex-0.3.327.apk",
-    "bytes": 23980652,
-    "sha256": "ece4d6eaf0057bb034f019addc3abaec5e6f452f48d7e6283af043fe157ed457",
+    "versionCode": 344,
+    "versionName": "0.3.344",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.344/apex-0.3.344.apk",
+    "bytes": 23998624,
+    "sha256": "9b8a8997eb096276637ad44096d396065b1830c1526b1051aa93408cccadd357",
     "zmiany": [
-      "Dotknięcie powiadomienia „Apex · nawigacja\" wraca do aplikacji",
-      "Gdy nowa mapa nie działa albo aplikacja zamyka się po jej zmianie, wraca poprzednia mapa",
-      "Przejazd zapisuje się na bieżąco: po zabiciu aplikacji lub restarcie tabletu trafia do „Przejechane\"",
-      "Objazd przy korku: motocykl od 10 minut, auto od 3 minut, do wyboru Pytaj / Automatycznie / Nie proponuj",
-      "Zapisane trasy mają przycisk „Jedź\"",
-      "Ostrzeżenia pogodowe IMGW pobierają granice powiatów same",
-      "Przy przegrzaniu tabletu znikają budynki 3D i drzewa, jest komunikat „Tablet gorący\"",
-      "Większe przyciski i odstępy, dłuższe i wyraźniejsze karty „Jedź / Nie\", pasek odliczania na karcie „Szybsza trasa\""
+      "Nowy wygląd Touring: pomarańczowe kolory zamiast niebieskich, ciepłe tło, jedna paleta i skala czcionek",
+      "Nowy ekran startowy z logo, kafelkami Dom, Ostatnie, Ulubione i układem dopasowanym do telefonu i tabletu",
+      "Nowa ikona aplikacji",
+      "Trasa leży pod etykietami mapy, kolory wariantów są czytelniejsze, a objazd jest fioletowy",
+      "Czytelniejsze drogi na mapie (autostrady, krajowe, łącznice), lepsza widoczność w słońcu i nocą",
+      "Na mapie od większego przybliżenia znaczki parkingów, jedzenia, toalet i widoków",
+      "Przy wariancie trasy widać krętość (°/km) i opis „Prosto / Łagodnie / Kręto / Bardzo kręto” oraz ile jest kilometrów szybkiej drogi i szutru",
+      "Prowadzenie i głos działają dalej, gdy ekran jest w tle"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.344",
+      "zmiany": [
+        "Nowy wygląd Touring: pomarańczowe kolory zamiast niebieskich, ciepłe tło, jedna paleta i skala czcionek",
+        "Nowy ekran startowy z logo, kafelkami Dom, Ostatnie, Ulubione i układem dopasowanym do telefonu i tabletu",
+        "Nowa ikona aplikacji",
+        "Trasa leży pod etykietami mapy, kolory wariantów są czytelniejsze, a objazd jest fioletowy",
+        "Czytelniejsze drogi na mapie (autostrady, krajowe, łącznice), lepsza widoczność w słońcu i nocą",
+        "Na mapie od większego przybliżenia znaczki parkingów, jedzenia, toalet i widoków",
+        "Przy wariancie trasy widać krętość (°/km) i opis „Prosto / Łagodnie / Kręto / Bardzo kręto” oraz ile jest kilometrów szybkiej drogi i szutru",
+        "Prowadzenie i głos działają dalej, gdy ekran jest w tle"
+      ]
+    },
     {
       "versionName": "0.3.327",
       "zmiany": [
@@ -309,19 +322,6 @@
       "zmiany": [
         "Stan: lista Usług (internet, dodatek w domu i poza, silnik tras, Stacja, TomTom, pogoda, radar) z kolorami i przyciskiem Sprawdź",
         "Test połączenia sprawdza też TomTom i Stację"
-      ]
-    },
-    {
-      "versionName": "0.3.172",
-      "zmiany": [
-        "Radar opadów (przycisk Radar na mapie, animacja 2 h, RainViewer, online)",
-        "Pogoda na trasie jak na Tab5: pasek ostrzeżenia, kafle, pasek trasy z opadami",
-        "Ciekawe: kafelek w Miejscach, zdjęcia, w bok X km, Pokaż na mapie",
-        "Znak ograniczenia pulsuje kolorem w swoim kwadracie",
-        "Zmień trasę: strzałka pozycji znika, czytelna etykieta czasu",
-        "Komunikaty błędów z dodatku z przyczyną; test połączenia pokazuje silnik tras i Stację",
-        "Gdy trasa wraca offline, karta z przyczyną na 20 s",
-        "Czekanie na silnik tras 25 s"
       ]
     }
   ],
