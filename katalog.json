@@ -77,16 +77,22 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 369,
-    "versionName": "0.3.369",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.369/apex-0.3.369.apk",
-    "bytes": 24150424,
-    "sha256": "fd33b0bfca43359b2a51c59ef5fa783dd9963389a2d9448ee7d756ffb26289c3",
+    "versionCode": 373,
+    "versionName": "0.3.373",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.373/apex-0.3.373.apk",
+    "bytes": 24166872,
+    "sha256": "3596f4aefc3aa28181fcfde5b263c07f029e8d0448321c71e0c0b3b16c86e8ac",
     "zmiany": [
-      "Nowy układ wszystkich ekranów: przyciski jazdy (Cisza, Postój, Menu) i pasek dojazdu na dole, nic już nie nachodzi na siebie i nie jest ucięte. Menu jazdy na całym ekranie: 8 najważniejszych kafli i d"
+      "Koniec zamykania się aplikacji w trakcie jazdy po wczytaniu nowej, krótszej trasy. Koniec ciągłego przeliczania trasy co 20 sekund na postoju i przy celu. Komunikaty (np. Nowa trasa, Parking przy celu"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.373",
+      "zmiany": [
+        "Koniec zamykania się aplikacji w trakcie jazdy po wczytaniu nowej, krótszej trasy. Koniec ciągłego przeliczania trasy co 20 sekund na postoju i przy celu. Komunikaty (np. Nowa trasa, Parking przy celu"
+      ]
+    },
     {
       "versionName": "0.3.369",
       "zmiany": [
@@ -283,19 +289,6 @@
         "Nowa ikona motocykla zamiast roweru.",
         "Znikła czerwona pinezka w rogu ekranu jazdy (pokazuje się dopiero, gdy przesuwasz podgląd trasy).",
         "Kod dostępu dla kolegi: jasny komunikat, gdy kod daje same trasy online, a mapy pobiera się zwykłym sposobem."
-      ]
-    },
-    {
-      "versionName": "0.3.238",
-      "zmiany": [
-        "Nowy ekran jazdy: na mapie tylko Głos, Postój i Menu, każdy z podpisem",
-        "Menu z nagłówkami: Zatrzymaj się, Trasa, Ekran i reszta, takie samo w jeździe i na postoju",
-        "Spójne, kolorowe ikony w całej aplikacji",
-        "Trasy najpierw liczy serwer, dopiero potem telefon: Inna trasa, objazdy, pętle, warianty i do 8 punktów po drodze",
-        "Kod dostępu dla kolegi: jeden kod daje trasy online i pobieranie map",
-        "Karta Warunki drogowe: korki i zamknięcia przed tobą na trasie",
-        "Wskazówki nie stają przy liczeniu innej trasy ani przy słabym zasięgu",
-        "Zanik zasilania w jeździe nie wyłącza nawigacji"
       ]
     }
   ],
