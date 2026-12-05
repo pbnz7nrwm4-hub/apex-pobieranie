@@ -77,16 +77,36 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 373,
-    "versionName": "0.3.373",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.373/apex-0.3.373.apk",
-    "bytes": 24166872,
-    "sha256": "3596f4aefc3aa28181fcfde5b263c07f029e8d0448321c71e0c0b3b16c86e8ac",
+    "versionCode": 385,
+    "versionName": "0.3.385",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-0.3.385/apex-0.3.385.apk",
+    "bytes": 24369885,
+    "sha256": "f84bfe101ae3d383d86573bcbc25645099de5215f0b08be909364b3bd188fe6c",
     "zmiany": [
-      "Koniec zamykania się aplikacji w trakcie jazdy po wczytaniu nowej, krótszej trasy. Koniec ciągłego przeliczania trasy co 20 sekund na postoju i przy celu. Komunikaty (np. Nowa trasa, Parking przy celu"
+      "Zapowiedzi głosowe są rzadsze i mówią tylko to, co jeszcze aktualne (nowy tryb „Inteligentne” dla nowych instalacji)",
+      "Przycisk „Wyśrodkuj” zawsze wraca do jazdy, a bez GPS pokazuje „—” i ostatnie znane wartości zamiast pustych pól",
+      "Nowy ekran „Moja trasa”: dodawanie, usuwanie, przestawianie i cofanie punktów bez gubienia ustawień odcinków",
+      "Karta miejsca ma widoczne przyciski „Prowadź tam po drodze”, „Dodaj do planu” i „Jedź bezpośrednio”",
+      "Objazdy i alternatywy: czytelniejsza mapa, porównanie czasów tą samą metodą, objazd nigdy nie włącza się bez Twojego potwierdzenia",
+      "Mniej parkingów na mapie, a stacje liczą się do limitu miejsc",
+      "Pogoda: poprawione ostrzeżenia IMGW (strefa czasu, upał, mróz, mgła) i lista wszystkich zagrożeń na trasie",
+      "Ustawienia: pasek trasy z wielu kategorii naraz, „Omijane drogi” otwierają prawdziwą edycję, bez nakładki „Przewiń”"
     ]
   },
   "historia": [
+    {
+      "versionName": "0.3.385",
+      "zmiany": [
+        "Zapowiedzi głosowe są rzadsze i mówią tylko to, co jeszcze aktualne (nowy tryb „Inteligentne” dla nowych instalacji)",
+        "Przycisk „Wyśrodkuj” zawsze wraca do jazdy, a bez GPS pokazuje „—” i ostatnie znane wartości zamiast pustych pól",
+        "Nowy ekran „Moja trasa”: dodawanie, usuwanie, przestawianie i cofanie punktów bez gubienia ustawień odcinków",
+        "Karta miejsca ma widoczne przyciski „Prowadź tam po drodze”, „Dodaj do planu” i „Jedź bezpośrednio”",
+        "Objazdy i alternatywy: czytelniejsza mapa, porównanie czasów tą samą metodą, objazd nigdy nie włącza się bez Twojego potwierdzenia",
+        "Mniej parkingów na mapie, a stacje liczą się do limitu miejsc",
+        "Pogoda: poprawione ostrzeżenia IMGW (strefa czasu, upał, mróz, mgła) i lista wszystkich zagrożeń na trasie",
+        "Ustawienia: pasek trasy z wielu kategorii naraz, „Omijane drogi” otwierają prawdziwą edycję, bez nakładki „Przewiń”"
+      ]
+    },
     {
       "versionName": "0.3.373",
       "zmiany": [
@@ -281,14 +301,6 @@
       "zmiany": [
         "Apteki, szpitale, toalety, woda pitna, bankomaty i kempingi znowu pokazują się w Miejscach (są w nowej mapie Polski).",
         "Okienko „Trasa z telefonu” nie wyskakuje już dla tras, które policzył sam tablet."
-      ]
-    },
-    {
-      "versionName": "0.3.242",
-      "zmiany": [
-        "Nowa ikona motocykla zamiast roweru.",
-        "Znikła czerwona pinezka w rogu ekranu jazdy (pokazuje się dopiero, gdy przesuwasz podgląd trasy).",
-        "Kod dostępu dla kolegi: jasny komunikat, gdy kod daje same trasy online, a mapy pobiera się zwykłym sposobem."
       ]
     }
   ],
