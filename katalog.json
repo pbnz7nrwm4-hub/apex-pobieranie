@@ -77,18 +77,19 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 545,
-    "versionName": "1.0.35",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-1.0.35/apex-1.0.35.apk",
-    "bytes": 27606847,
-    "sha256": "cdd1a21fa07ffe6911f27be944e490390e78763b587dd220f99b646b2b0e645f",
+    "versionCode": 546,
+    "versionName": "1.0.36",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-1.0.36/apex-1.0.36.apk",
+    "bytes": 27606943,
+    "sha256": "d003ed27cbc0210cce680234b5bbdaafcf6fcae2ee7a38ba11484a71503f698e",
     "zmiany": [
+      "Poprawka: w „Jeździe w grupie” znowu wpiszesz imię. Klawiatura nie znika już w okienkach z polem, na przykład „Zapisz ulubione” i „Zmień nazwę”.",
       "Jazda w grupie: Menu, „Ekipa”, „Zacznij grupę”. Kolega skanuje kod QR albo dotyka linku i jedzie z Wami. Grupa i link działają, dopóki trwa grupa, także gdy zaprosisz kogoś dzień wcześniej.",
       "Na ekranie jazdy widać każdego kolegę: jedzie, stoi, rozmawia, ma przerwę albo stracił łączność, od kiedy i ile kilometrów od Ciebie, z przodu czy z tyłu. O ważnych rzeczach usłyszysz też w kasku.",
       "Wszyscy jadą tą samą trasą co prowadzący. Gdy ją zmieni, dostaniesz pytanie, czy jedziesz nową. Miejsce zbiórki jest fioletowe, wspólna trasa niebieska.",
       "Zaprosić może każdy z grupy. Kto dojeżdża później, tego zobaczysz z odległością. Z grupy wyjdziesz także w czasie jazdy, z cofnięciem przez 8 sekund, a „Wróć do grupy” działa bez nowego linku.",
       "Po 2 godzinach postoju Apex przestaje wysyłać Twoją pozycję. Gdy ruszysz, zapyta, czy jedziesz dalej z grupą.",
-      "48 znaczków do wyboru i trasa plikiem GPX dla kogoś bez Apex. Cała grupa potrzebuje wersji 1.0.35 lub nowszej.",
+      "48 znaczków do wyboru i trasa plikiem GPX dla kogoś bez Apex. Cała grupa potrzebuje wersji 1.0.36 lub nowszej.",
       "Zaplanuj jazdę: wybierz cel, dzień i godzinę, a koledzy dostaną link i odpowiedzą, czy jadą i skąd ruszają.",
       "Apex zaproponuje trzy miejsca zbiórki i pokaże na mapie, ile kto nadkłada drogi. Skąd kto rusza, nie zobaczy nikt inny.",
       "Każdy dostaje własną godzinę wyjazdu i trasę na zbiórkę: szybko, kręto albo bardzo kręto, jak kto lubi.",
@@ -97,6 +98,23 @@
     ]
   },
   "historia": [
+    {
+      "versionName": "1.0.36",
+      "zmiany": [
+        "Poprawka: w „Jeździe w grupie” znowu wpiszesz imię. Klawiatura nie znika już w okienkach z polem, na przykład „Zapisz ulubione” i „Zmień nazwę”.",
+        "Jazda w grupie: Menu, „Ekipa”, „Zacznij grupę”. Kolega skanuje kod QR albo dotyka linku i jedzie z Wami. Grupa i link działają, dopóki trwa grupa, także gdy zaprosisz kogoś dzień wcześniej.",
+        "Na ekranie jazdy widać każdego kolegę: jedzie, stoi, rozmawia, ma przerwę albo stracił łączność, od kiedy i ile kilometrów od Ciebie, z przodu czy z tyłu. O ważnych rzeczach usłyszysz też w kasku.",
+        "Wszyscy jadą tą samą trasą co prowadzący. Gdy ją zmieni, dostaniesz pytanie, czy jedziesz nową. Miejsce zbiórki jest fioletowe, wspólna trasa niebieska.",
+        "Zaprosić może każdy z grupy. Kto dojeżdża później, tego zobaczysz z odległością. Z grupy wyjdziesz także w czasie jazdy, z cofnięciem przez 8 sekund, a „Wróć do grupy” działa bez nowego linku.",
+        "Po 2 godzinach postoju Apex przestaje wysyłać Twoją pozycję. Gdy ruszysz, zapyta, czy jedziesz dalej z grupą.",
+        "48 znaczków do wyboru i trasa plikiem GPX dla kogoś bez Apex. Cała grupa potrzebuje wersji 1.0.36 lub nowszej.",
+        "Zaplanuj jazdę: wybierz cel, dzień i godzinę, a koledzy dostaną link i odpowiedzą, czy jadą i skąd ruszają.",
+        "Apex zaproponuje trzy miejsca zbiórki i pokaże na mapie, ile kto nadkłada drogi. Skąd kto rusza, nie zobaczy nikt inny.",
+        "Każdy dostaje własną godzinę wyjazdu i trasę na zbiórkę: szybko, kręto albo bardzo kręto, jak kto lubi.",
+        "Przypomnienia: wieczorem i rano z pogodą, a kwadrans przed wyjazdem z gotową trasą. Kto jeszcze nie wie, czy jedzie, dostanie jedno pytanie dzień wcześniej.",
+        "Grupa widzi pozycje dopiero od godziny przed zbiórką i tylko tych, którzy dotkną „Ruszam”."
+      ]
+    },
     {
       "versionName": "1.0.35",
       "zmiany": [
@@ -294,19 +312,6 @@
         "Klawiaturę i prędkość na czerwono da się znaleźć w szukaniu ustawień",
         "Szybsze szukanie miejsc",
         "Kafelek „Ciekawe” jest zawsze widoczny; gdy mapa nie ma bazy ciekawych miejsc, mówi, że potrzebna jest nowa mapa"
-      ]
-    },
-    {
-      "versionName": "0.3.258",
-      "zmiany": [
-        "Korki widać już na podglądzie trasy, przed ruszeniem",
-        "Szybsze przeliczanie trasy po zjechaniu z niej: wynik pokazuje się od razu, a strzałka stoi tam, gdzie naprawdę jesteś",
-        "Szukanie miejsc rozumie odmianę i krótkie słowa, np. „apteka w Katowicach”, „starostwo w Będzinie”, i znajduje je mimo literówki",
-        "Do wyboru klawiatura Apex albo systemowa; polskie litery pod przytrzymaniem litery, z podpowiedzią na klawiszu",
-        "Pole prędkości robi się czerwone dopiero 5 km/h ponad limitem; wartość można zmienić w ustawieniach",
-        "Skręty tylko tam, gdzie naprawdę jest skrzyżowanie, bez fałszywych i powtórzonych na łukach (dotyczy tras liczonych w telefonie)",
-        "Zapowiedź skrętu zależy od prędkości: przy szybszej jeździe pada wcześniej",
-        "Przyciski mapy nie zasłaniają znaku ograniczenia i kropli radaru"
       ]
     }
   ],
