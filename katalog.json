@@ -77,13 +77,16 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 546,
-    "versionName": "1.0.36",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-1.0.36/apex-1.0.36.apk",
-    "bytes": 27606943,
-    "sha256": "d003ed27cbc0210cce680234b5bbdaafcf6fcae2ee7a38ba11484a71503f698e",
+    "versionCode": 547,
+    "versionName": "1.0.37",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-1.0.37/apex-1.0.37.apk",
+    "bytes": 27624971,
+    "sha256": "4e1203c0abe796aa990366b1ed722d92f4686c0cb58e22bc6d9ca713f7ac2e5a",
     "zmiany": [
-      "Poprawka: w „Jeździe w grupie” znowu wpiszesz imię. Klawiatura nie znika już w okienkach z polem, na przykład „Zapisz ulubione” i „Zmień nazwę”.",
+      "Klawiatura Apex jest teraz w każdym polu: imię, link, nazwa trasy, adres stacji radiowej. Ma wielkie litery, znaki do adresów i „Wklej”. W „Jeździe w grupie” znowu wpiszesz imię.",
+      "Planer ekipy: ułóż trasę na komputerze, na stronie ekipy, i wyślij ją do Apex. Styl i unikanie ustawisz dla trasy i odcinków, dodasz ciekawe miejsca, wczytasz i zapiszesz GPX. „Pętla” ułoży wycieczkę na tyle godzin albo kilometrów, ile chcesz.",
+      "Powiązanie: Menu, „Ekipa”, „Powiąż z planerem” i kod ze strony. Trasy są potem w Zapisanych trasach, w części „Z planera”, i działają bez internetu. Apex dowiezie Cię na początek, a po zjeździe wróci na ułożoną drogę. Nowy PIN, gdy zapomnisz starego, ustawisz w Menu, „Ekipa”.",
+      "Trasa rusza także wtedy, gdy start albo cel leży przy prywatnej drodze: Apex bierze najbliższą, na którą wolno wjechać. Gdy takiej nie ma, mówi, który punkt przesunąć.",
       "Jazda w grupie: Menu, „Ekipa”, „Zacznij grupę”. Kolega skanuje kod QR albo dotyka linku i jedzie z Wami. Grupa i link działają, dopóki trwa grupa, także gdy zaprosisz kogoś dzień wcześniej.",
       "Na ekranie jazdy widać każdego kolegę: jedzie, stoi, rozmawia, ma przerwę albo stracił łączność, od kiedy i ile kilometrów od Ciebie, z przodu czy z tyłu. O ważnych rzeczach usłyszysz też w kasku.",
       "Wszyscy jadą tą samą trasą co prowadzący. Gdy ją zmieni, dostaniesz pytanie, czy jedziesz nową. Miejsce zbiórki jest fioletowe, wspólna trasa niebieska.",
@@ -98,6 +101,26 @@
     ]
   },
   "historia": [
+    {
+      "versionName": "1.0.37",
+      "zmiany": [
+        "Klawiatura Apex jest teraz w każdym polu: imię, link, nazwa trasy, adres stacji radiowej. Ma wielkie litery, znaki do adresów i „Wklej”. W „Jeździe w grupie” znowu wpiszesz imię.",
+        "Planer ekipy: ułóż trasę na komputerze, na stronie ekipy, i wyślij ją do Apex. Styl i unikanie ustawisz dla trasy i odcinków, dodasz ciekawe miejsca, wczytasz i zapiszesz GPX. „Pętla” ułoży wycieczkę na tyle godzin albo kilometrów, ile chcesz.",
+        "Powiązanie: Menu, „Ekipa”, „Powiąż z planerem” i kod ze strony. Trasy są potem w Zapisanych trasach, w części „Z planera”, i działają bez internetu. Apex dowiezie Cię na początek, a po zjeździe wróci na ułożoną drogę. Nowy PIN, gdy zapomnisz starego, ustawisz w Menu, „Ekipa”.",
+        "Trasa rusza także wtedy, gdy start albo cel leży przy prywatnej drodze: Apex bierze najbliższą, na którą wolno wjechać. Gdy takiej nie ma, mówi, który punkt przesunąć.",
+        "Jazda w grupie: Menu, „Ekipa”, „Zacznij grupę”. Kolega skanuje kod QR albo dotyka linku i jedzie z Wami. Grupa i link działają, dopóki trwa grupa, także gdy zaprosisz kogoś dzień wcześniej.",
+        "Na ekranie jazdy widać każdego kolegę: jedzie, stoi, rozmawia, ma przerwę albo stracił łączność, od kiedy i ile kilometrów od Ciebie, z przodu czy z tyłu. O ważnych rzeczach usłyszysz też w kasku.",
+        "Wszyscy jadą tą samą trasą co prowadzący. Gdy ją zmieni, dostaniesz pytanie, czy jedziesz nową. Miejsce zbiórki jest fioletowe, wspólna trasa niebieska.",
+        "Zaprosić może każdy z grupy. Kto dojeżdża później, tego zobaczysz z odległością. Z grupy wyjdziesz także w czasie jazdy, z cofnięciem przez 8 sekund, a „Wróć do grupy” działa bez nowego linku.",
+        "Po 2 godzinach postoju Apex przestaje wysyłać Twoją pozycję. Gdy ruszysz, zapyta, czy jedziesz dalej z grupą.",
+        "48 znaczków do wyboru i trasa plikiem GPX dla kogoś bez Apex. Cała grupa potrzebuje wersji 1.0.36 lub nowszej.",
+        "Zaplanuj jazdę: wybierz cel, dzień i godzinę, a koledzy dostaną link i odpowiedzą, czy jadą i skąd ruszają.",
+        "Apex zaproponuje trzy miejsca zbiórki i pokaże na mapie, ile kto nadkłada drogi. Skąd kto rusza, nie zobaczy nikt inny.",
+        "Każdy dostaje własną godzinę wyjazdu i trasę na zbiórkę: szybko, kręto albo bardzo kręto, jak kto lubi.",
+        "Przypomnienia: wieczorem i rano z pogodą, a kwadrans przed wyjazdem z gotową trasą. Kto jeszcze nie wie, czy jedzie, dostanie jedno pytanie dzień wcześniej.",
+        "Grupa widzi pozycje dopiero od godziny przed zbiórką i tylko tych, którzy dotkną „Ruszam”."
+      ]
+    },
     {
       "versionName": "1.0.36",
       "zmiany": [
@@ -301,17 +324,6 @@
         "Mapy nie pobierają się już same w tle, tylko gdy naciśniesz przycisk",
         "„Trasa z telefonu” pojawia się jako mała karta na mapie i tylko dla trasy naprawdę wysłanej z telefonu",
         "W „O programie” widać, która mapa jest używana"
-      ]
-    },
-    {
-      "versionName": "0.3.266",
-      "zmiany": [
-        "Pogoda na trasie pobiera się od razu po wyznaczeniu trasy, także bez GPS, i nie wisi już na „Pobieram prognozę…”",
-        "W menu jazdy nie znikają kafelki Dom, Pogoda, Ustawienia i Zgłoś uwagę",
-        "Przy prędkości na czerwono nowy wybór „Własny”: zapas od 0 do 30 km/h dużymi przyciskami plus i minus",
-        "Klawiaturę i prędkość na czerwono da się znaleźć w szukaniu ustawień",
-        "Szybsze szukanie miejsc",
-        "Kafelek „Ciekawe” jest zawsze widoczny; gdy mapa nie ma bazy ciekawych miejsc, mówi, że potrzebna jest nowa mapa"
       ]
     }
   ],
