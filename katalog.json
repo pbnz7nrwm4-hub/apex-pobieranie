@@ -77,30 +77,40 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 547,
-    "versionName": "1.0.37",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-1.0.37/apex-1.0.37.apk",
-    "bytes": 27624971,
-    "sha256": "4e1203c0abe796aa990366b1ed722d92f4686c0cb58e22bc6d9ca713f7ac2e5a",
+    "versionCode": 548,
+    "versionName": "1.0.38",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-1.0.38/apex-1.0.38.apk",
+    "bytes": 27658275,
+    "sha256": "421371931001fe19dce58edeeab109a6f3b58cc463f1d9e300ee401816a5b288",
     "zmiany": [
-      "Klawiatura Apex jest teraz w każdym polu: imię, link, nazwa trasy, adres stacji radiowej. Ma wielkie litery, znaki do adresów i „Wklej”. W „Jeździe w grupie” znowu wpiszesz imię.",
-      "Planer ekipy: ułóż trasę na komputerze, na stronie ekipy, i wyślij ją do Apex. Styl i unikanie ustawisz dla trasy i odcinków, dodasz ciekawe miejsca, wczytasz i zapiszesz GPX. „Pętla” ułoży wycieczkę na tyle godzin albo kilometrów, ile chcesz.",
-      "Powiązanie: Menu, „Ekipa”, „Powiąż z planerem” i kod ze strony. Trasy są potem w Zapisanych trasach, w części „Z planera”, i działają bez internetu. Apex dowiezie Cię na początek, a po zjeździe wróci na ułożoną drogę. Nowy PIN, gdy zapomnisz starego, ustawisz w Menu, „Ekipa”.",
-      "Trasa rusza także wtedy, gdy start albo cel leży przy prywatnej drodze: Apex bierze najbliższą, na którą wolno wjechać. Gdy takiej nie ma, mówi, który punkt przesunąć.",
-      "Jazda w grupie: Menu, „Ekipa”, „Zacznij grupę”. Kolega skanuje kod QR albo dotyka linku i jedzie z Wami. Grupa i link działają, dopóki trwa grupa, także gdy zaprosisz kogoś dzień wcześniej.",
-      "Na ekranie jazdy widać każdego kolegę: jedzie, stoi, rozmawia, ma przerwę albo stracił łączność, od kiedy i ile kilometrów od Ciebie, z przodu czy z tyłu. O ważnych rzeczach usłyszysz też w kasku.",
-      "Wszyscy jadą tą samą trasą co prowadzący. Gdy ją zmieni, dostaniesz pytanie, czy jedziesz nową. Miejsce zbiórki jest fioletowe, wspólna trasa niebieska.",
-      "Zaprosić może każdy z grupy. Kto dojeżdża później, tego zobaczysz z odległością. Z grupy wyjdziesz także w czasie jazdy, z cofnięciem przez 8 sekund, a „Wróć do grupy” działa bez nowego linku.",
-      "Po 2 godzinach postoju Apex przestaje wysyłać Twoją pozycję. Gdy ruszysz, zapyta, czy jedziesz dalej z grupą.",
-      "48 znaczków do wyboru i trasa plikiem GPX dla kogoś bez Apex. Cała grupa potrzebuje wersji 1.0.36 lub nowszej.",
-      "Zaplanuj jazdę: wybierz cel, dzień i godzinę, a koledzy dostaną link i odpowiedzą, czy jadą i skąd ruszają.",
-      "Apex zaproponuje trzy miejsca zbiórki i pokaże na mapie, ile kto nadkłada drogi. Skąd kto rusza, nie zobaczy nikt inny.",
-      "Każdy dostaje własną godzinę wyjazdu i trasę na zbiórkę: szybko, kręto albo bardzo kręto, jak kto lubi.",
-      "Przypomnienia: wieczorem i rano z pogodą, a kwadrans przed wyjazdem z gotową trasą. Kto jeszcze nie wie, czy jedzie, dostanie jedno pytanie dzień wcześniej.",
-      "Grupa widzi pozycje dopiero od godziny przed zbiórką i tylko tych, którzy dotkną „Ruszam”."
+      "Trasa z planera ma nowy przycisk „Jedź z ekipą”. Wybierasz dzień i godzinę, wysyłasz link, a Apex zaproponuje zbiórkę w dowolnym miejscu tej trasy.",
+      "„Zacznij grupę” nazywa się teraz „Jedziemy razem teraz”: to dla tych, którzy stoją obok i zaraz ruszają.",
+      "Wszyscy jadą dokładnie tą samą drogą co prowadzący. Gdy ją zmieni, u Ciebie zmieni się sama po 10 sekundach, chyba że dotkniesz „Zostaw moją”. Gdy prowadzący tylko pomyli zakręt, Twoja trasa zostaje.",
+      "Trasa włączona przed założeniem grupy też trafia do kolegów. Po dziurze w zasięgu Apex pobierze ją sam.",
+      "Prowadzenie oddasz jednym dotknięciem. Gdy prowadzący nie ma łączności od 10 minut, każdy może je przejąć.",
+      "Trasa z planera: objazd korka, „Objazd” z Menu i dodany postój wracają na narysowaną drogę. Zaplanowane przerwy są wliczone w godzinę dojazdu.",
+      "Nowe „Prowadź do kolegi”: dotknij znaczków kolegów na ekranie jazdy. Prowadzący wybiera, czy jedzie sam, czy z całą grupą. Potem „Wróć na trasę”.",
+      "Tankujesz, jesz albo chcesz, żeby zaczekali? Powiedz to grupie jednym dotknięciem, zobaczą i usłyszą to w kasku.",
+      "Kolega bez Apex otwiera ten sam link i wybiera „Jadę bez Apex”. Widzicie go, dopóki ma otwartą stronę i świecący ekran.",
+      "Poprawiasz trasę na stronie planera już po zaproszeniu? „Wyślij im nową trasę” i dostaną ją wszyscy, a zbiórka zostaje."
     ]
   },
   "historia": [
+    {
+      "versionName": "1.0.38",
+      "zmiany": [
+        "Trasa z planera ma nowy przycisk „Jedź z ekipą”. Wybierasz dzień i godzinę, wysyłasz link, a Apex zaproponuje zbiórkę w dowolnym miejscu tej trasy.",
+        "„Zacznij grupę” nazywa się teraz „Jedziemy razem teraz”: to dla tych, którzy stoją obok i zaraz ruszają.",
+        "Wszyscy jadą dokładnie tą samą drogą co prowadzący. Gdy ją zmieni, u Ciebie zmieni się sama po 10 sekundach, chyba że dotkniesz „Zostaw moją”. Gdy prowadzący tylko pomyli zakręt, Twoja trasa zostaje.",
+        "Trasa włączona przed założeniem grupy też trafia do kolegów. Po dziurze w zasięgu Apex pobierze ją sam.",
+        "Prowadzenie oddasz jednym dotknięciem. Gdy prowadzący nie ma łączności od 10 minut, każdy może je przejąć.",
+        "Trasa z planera: objazd korka, „Objazd” z Menu i dodany postój wracają na narysowaną drogę. Zaplanowane przerwy są wliczone w godzinę dojazdu.",
+        "Nowe „Prowadź do kolegi”: dotknij znaczków kolegów na ekranie jazdy. Prowadzący wybiera, czy jedzie sam, czy z całą grupą. Potem „Wróć na trasę”.",
+        "Tankujesz, jesz albo chcesz, żeby zaczekali? Powiedz to grupie jednym dotknięciem, zobaczą i usłyszą to w kasku.",
+        "Kolega bez Apex otwiera ten sam link i wybiera „Jadę bez Apex”. Widzicie go, dopóki ma otwartą stronę i świecący ekran.",
+        "Poprawiasz trasę na stronie planera już po zaproszeniu? „Wyślij im nową trasę” i dostaną ją wszyscy, a zbiórka zostaje."
+      ]
+    },
     {
       "versionName": "1.0.37",
       "zmiany": [
@@ -313,17 +323,6 @@
         "Aplikacja zapisuje błędy i zawieszenia, żeby można je było znaleźć (Pomoc → Wyślij dziennik)",
         "Poprawki: ustawienie Korki, kopia ustawień w trybie Oba, radar w tle, adres domowy, pojazd w grupie",
         "Mapa z domu nie pobiera się drugi raz, gdy jest już zainstalowana"
-      ]
-    },
-    {
-      "versionName": "0.3.276",
-      "zmiany": [
-        "Mapy: jeden prosty ekran. Widzisz, jaką mapę masz, czy jest nowsza, i jeden przycisk „Pobierz i włącz”",
-        "Nowa mapa włącza się sama po pobraniu. Wcześniej pobrana mapa nie włączała się wcale",
-        "Podczas pobierania mapy widać pasek i każdy etap, a przy błędzie konkretny powód",
-        "Mapy nie pobierają się już same w tle, tylko gdy naciśniesz przycisk",
-        "„Trasa z telefonu” pojawia się jako mała karta na mapie i tylko dla trasy naprawdę wysłanej z telefonu",
-        "W „O programie” widać, która mapa jest używana"
       ]
     }
   ],
