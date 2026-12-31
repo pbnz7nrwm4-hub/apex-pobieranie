@@ -77,25 +77,22 @@
   ],
   "zrodla": "Dane map © autorzy OpenStreetMap (ODbL). Opisy ciekawych miejsc: Wikipedia (CC BY-SA).",
   "aplikacja": {
-    "versionCode": 548,
-    "versionName": "1.0.38",
-    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-1.0.38/apex-1.0.38.apk",
-    "bytes": 27658275,
-    "sha256": "421371931001fe19dce58edeeab109a6f3b58cc463f1d9e300ee401816a5b288",
+    "versionCode": 550,
+    "versionName": "1.0.40",
+    "url": "https://github.com/pbnz7nrwm4-hub/apex-pobieranie/releases/download/apex-1.0.40/apex-1.0.40.apk",
+    "bytes": 27659307,
+    "sha256": "79943e6970b128f772a0a6154a2bae58dc3158d02eb3c1bc7124c7568ec3b2d1",
     "zmiany": [
-      "Trasa z planera ma nowy przycisk „Jedź z ekipą”. Wybierasz dzień i godzinę, wysyłasz link, a Apex zaproponuje zbiórkę w dowolnym miejscu tej trasy.",
-      "„Zacznij grupę” nazywa się teraz „Jedziemy razem teraz”: to dla tych, którzy stoją obok i zaraz ruszają.",
-      "Wszyscy jadą dokładnie tą samą drogą co prowadzący. Gdy ją zmieni, u Ciebie zmieni się sama po 10 sekundach, chyba że dotkniesz „Zostaw moją”. Gdy prowadzący tylko pomyli zakręt, Twoja trasa zostaje.",
-      "Trasa włączona przed założeniem grupy też trafia do kolegów. Po dziurze w zasięgu Apex pobierze ją sam.",
-      "Prowadzenie oddasz jednym dotknięciem. Gdy prowadzący nie ma łączności od 10 minut, każdy może je przejąć.",
-      "Trasa z planera: objazd korka, „Objazd” z Menu i dodany postój wracają na narysowaną drogę. Zaplanowane przerwy są wliczone w godzinę dojazdu.",
-      "Nowe „Prowadź do kolegi”: dotknij znaczków kolegów na ekranie jazdy. Prowadzący wybiera, czy jedzie sam, czy z całą grupą. Potem „Wróć na trasę”.",
-      "Tankujesz, jesz albo chcesz, żeby zaczekali? Powiedz to grupie jednym dotknięciem, zobaczą i usłyszą to w kasku.",
-      "Kolega bez Apex otwiera ten sam link i wybiera „Jadę bez Apex”. Widzicie go, dopóki ma otwartą stronę i świecący ekran.",
-      "Poprawiasz trasę na stronie planera już po zaproszeniu? „Wyślij im nową trasę” i dostaną ją wszyscy, a zbiórka zostaje."
+      "Klucz do Stacji i dodatku Apex wysyła tylko szyfrowanym połączeniem i tylko do Twojego serwera. W obcej sieci Wi-Fi niczego mu nie odda."
     ]
   },
   "historia": [
+    {
+      "versionName": "1.0.40",
+      "zmiany": [
+        "Klucz do Stacji i dodatku Apex wysyła tylko szyfrowanym połączeniem i tylko do Twojego serwera. W obcej sieci Wi-Fi niczego mu nie odda."
+      ]
+    },
     {
       "versionName": "1.0.38",
       "zmiany": [
@@ -312,17 +309,6 @@
         "Objazd i inna trasa nie zacinają ekranu",
         "Aplikacja sprząta niedokończone pobieranie map i oszczędza baterię (jasność ekranu)",
         "Mniej zawieszeń i szybsze czytanie mapy"
-      ]
-    },
-    {
-      "versionName": "0.3.289",
-      "zmiany": [
-        "Koniec zawieszania ekranu po wybraniu celu bez GPS",
-        "Nowa mapa przełącza się płynniej, bez zacinania ekranu",
-        "Szybsze szukanie adresów: najpierw dokładne wyniki, literówki dopiero gdy nic nie pasuje",
-        "Aplikacja zapisuje błędy i zawieszenia, żeby można je było znaleźć (Pomoc → Wyślij dziennik)",
-        "Poprawki: ustawienie Korki, kopia ustawień w trybie Oba, radar w tle, adres domowy, pojazd w grupie",
-        "Mapa z domu nie pobiera się drugi raz, gdy jest już zainstalowana"
       ]
     }
   ],
